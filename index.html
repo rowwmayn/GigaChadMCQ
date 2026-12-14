@@ -1,0 +1,994 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>GigaChadMcq</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<style>
+:root{--bg:#f7f7f5;--fg:#1d1d1b;--mut:#6b6b66;--card:#fff;--bd:#dcdcd6;--ac:#2f5fd0;--acf:#fff;--ok:#1f8a4c;--bad:#c93b3b;--warn:#b7791f;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#141413;--fg:#ecece8;--mut:#9a9a93;--card:#1e1e1c;--bd:#33332f;--ac:#7aa2ff;--acf:#10131a;--ok:#4cc380;--bad:#ff7a7a;--warn:#e3b55c;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#141413;--fg:#ecece8;--mut:#9a9a93;--card:#1e1e1c;--bd:#33332f;--ac:#7aa2ff;--acf:#10131a;--ok:#4cc380;--bad:#ff7a7a;--warn:#e3b55c;color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;max-width:740px;margin:0 auto;padding:12px 14px 80px}
+h1{font-size:20px;margin:8px 0 4px}
+nav{display:flex;gap:6px;position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);padding:6px 0;z-index:5}
+nav button{flex:1;padding:9px 4px;border:1px solid var(--bd);background:var(--card);color:var(--fg);border-radius:10px;font:inherit;font-size:14px;cursor:pointer}
+nav button.on{background:var(--ac);color:var(--acf);border-color:var(--ac);font-weight:600}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:14px;margin:10px 0}
+label{display:block;font-size:13px;color:var(--mut);margin:10px 0 4px}
+input,select,textarea{width:100%;padding:9px 10px;border:1px solid var(--bd);border-radius:9px;background:var(--bg);color:var(--fg);font:inherit}
+textarea{min-height:84px;resize:vertical}
+.row{display:flex;gap:8px;align-items:center}.row>*{flex:1}
+.btn{padding:11px 14px;border:0;border-radius:10px;background:var(--ac);color:var(--acf);font:inherit;font-weight:600;width:100%;margin-top:12px;cursor:pointer}
+.btn.alt{background:var(--card);color:var(--fg);border:1px solid var(--bd)}
+.btn.sm{width:auto;padding:6px 10px;margin:0;font-size:13px;font-weight:500}
+.opt{display:block;width:100%;text-align:left;padding:12px;margin:8px 0;border:1px solid var(--bd);border-radius:10px;background:var(--bg);color:var(--fg);font:inherit;cursor:pointer}
+.opt.ok{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 18%,var(--bg))}
+.opt.bad{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 18%,var(--bg))}
+.opt.sel{border-color:var(--ac);background:color-mix(in srgb,var(--ac) 12%,var(--bg))}
+.mut{color:var(--mut);font-size:13px}.q{font-size:17px;white-space:pre-wrap;margin:10px 0}
+.chip{display:inline-block;font-size:12px;padding:2px 8px;border-radius:99px;border:1px solid var(--bd);margin:2px 4px 2px 0;color:var(--mut)}
+.chip.w{color:var(--warn);border-color:var(--warn)}.chip.b{color:var(--bad);border-color:var(--bad)}.chip.g{color:var(--ok);border-color:var(--ok)}.chip.ac{color:var(--ac);border-color:var(--ac)}
+.bar{height:6px;background:var(--bd);border-radius:9px;overflow:hidden;margin:8px 0}.bar i{display:block;height:100%;background:var(--ac);transition:width .2s}
+.item{border-top:1px solid var(--bd);padding:10px 0}.item:first-child{border-top:0}
+.msg{color:var(--ok);font-size:14px;min-height:20px;margin-top:8px}
+.tbl{width:100%;border-collapse:collapse;font-size:13px}.tbl td,.tbl th{padding:6px 4px;text-align:left;border-bottom:1px solid var(--bd)}
+.pass{max-height:34vh;overflow-y:auto;white-space:pre-wrap;border-left:3px solid var(--ac);background:color-mix(in srgb,var(--ac) 5%,var(--bg));padding:8px 12px;margin:8px 0;border-radius:0 8px 8px 0;font-size:15px}
+.pass-hdr{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--ac);font-weight:600;margin-bottom:4px}
+.qnav{display:flex;flex-wrap:wrap;gap:4px;margin:8px 0;max-height:84px;overflow-y:auto;padding:2px 0}
+.qpill{min-width:28px;height:26px;padding:0 6px;border-radius:7px;border:1px solid var(--bd);background:var(--bg);color:var(--mut);font:inherit;font-size:12px;cursor:pointer}
+.qpill.cur{border-color:var(--ac);font-weight:700;color:var(--ac);box-shadow:0 0 0 1px var(--ac)}
+.qpill.def{border-color:var(--warn);color:var(--warn);background:color-mix(in srgb,var(--warn) 12%,var(--bg))}
+.qpill.ok{border-color:var(--ok);color:var(--ok);background:color-mix(in srgb,var(--ok) 12%,var(--bg))}
+.qpill.bad{border-color:var(--bad);color:var(--bad);background:color-mix(in srgb,var(--bad) 12%,var(--bg))}
+.qpill.un{border-color:var(--ac);color:var(--ac);background:color-mix(in srgb,var(--ac) 10%,var(--bg))}
+.katex{font-size:1.05em}
+.dropzone{border:2px dashed var(--bd);border-radius:12px;padding:16px;text-align:center;color:var(--mut);cursor:pointer;margin-top:8px;transition:border-color .15s,background .15s}
+.dropzone:hover,.dropzone.drag{border-color:var(--ac);background:color-mix(in srgb,var(--ac) 6%,var(--bg));color:var(--fg)}
+</style>
+</head>
+<body>
+<div style="display:flex;justify-content:space-between;align-items:center;gap:8px">
+  <h1>GigaChadMcq</h1>
+  <span style="display:flex;gap:6px;align-items:center">
+    <button class="btn alt sm" data-a=theme id=themeBtn title="Toggle light/dark theme">Theme</button>
+    <button class="btn alt sm" data-a=syncgh id=syncBtn title="Fetch latest JSON files from GitHub repo">Sync GitHub</button>
+  </span>
+</div>
+<div id=savebar style="display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:8px 11px;border-radius:10px;border:1px solid var(--bd);background:var(--card);margin:6px 0;font-size:13px">
+  <span id=st style="font-weight:500">Initializing local storage…</span>
+  <span style="display:flex;gap:6px;flex-shrink:0;flex-wrap:wrap">
+    <label class="btn alt sm" style="display:inline-flex;align-items:center;cursor:pointer">
+      + Load JSON(s)
+      <input type="file" id="filePicker" accept=".json,application/json" multiple style="display:none">
+    </label>
+    <button class="btn alt sm" data-a=dljson title="Download active paper JSON to commit to GitHub">Export Paper</button>
+    <button class="btn sm" data-a=dlbundle title="Download full local backup of all papers & stats">Backup All</button>
+  </span>
+</div>
+<nav>
+<button data-t="p" data-a="go">Practice</button>
+<button data-t="k" data-a="go">Answer Key</button>
+<button data-t="a" data-a="go">Add</button>
+<button data-t="b" data-a="go">Bank</button>
+<button data-t="s" data-a="go">Stats &amp; Papers</button>
+</nav>
+<div id="v"></div>
+<script>
+let Q=[],ready=false;
+const $=s=>document.querySelector(s);
+const LS_KEY='gigachadmcq_static_v1';
+const THEME_KEY='gigachadmcq_theme';
+
+/* Theme initialization */
+(()=>{
+  const saved=localStorage.getItem(THEME_KEY);
+  if(saved==='dark'||saved==='light')document.documentElement.dataset.theme=saved;
+})();
+
+const setFs=(m,state='ok')=>{
+  const el=document.getElementById('st'),bar=document.getElementById('savebar');
+  if(el)el.textContent=m;
+  if(!bar)return;
+  if(state==='err'){
+    bar.style.borderColor='var(--bad)';
+    bar.style.background='color-mix(in srgb,var(--bad) 14%,var(--card))';
+    el.style.color='var(--bad)';
+  }else if(state==='warn'){
+    bar.style.borderColor='var(--warn)';
+    bar.style.background='color-mix(in srgb,var(--warn) 14%,var(--card))';
+    el.style.color='var(--warn)';
+  }else{
+    bar.style.borderColor='var(--bd)';
+    bar.style.background='var(--card)';
+    el.style.color='var(--ok)';
+  }
+};
+
+/* Persist everything directly in localStorage (zero backend needed) */
+const saveLocal=(label='')=>{
+  if(!ready)return;
+  try{
+    const byFile={};
+    Q.forEach(x=>{
+      const f=x._file||'default.json';
+      (byFile[f]=byFile[f]||[]).push(ser(x));
+    });
+    localStorage.setItem(LS_KEY,JSON.stringify({ts:Date.now(),files:byFile}));
+    const fCount=Object.keys(byFile).length;
+    setFs(`${label?label+' · ':''}Cached locally (${Q.length} Qs across ${fCount} paper${fCount===1?'':'s'}) · ${new Date().toLocaleTimeString()}`,'ok');
+  }catch(e){
+    setFs(`Storage warning (${e.message}) — export your JSON backup!`,'err');
+  }
+};
+const savePaper=file=>saveLocal(file?`Updated ${file}`:'Saved');
+const saveAll=()=>saveLocal('All changes saved');
+
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const EX=['IBA DU','GRE','GMAT'];
+const SEC_IBA=['Language and Communication','Mathematics','Analytical Ability'];
+const normSec=(exam,t)=>{
+  const s=String(t||'').trim();
+  if(exam==='IBA DU'||!exam){
+    const l=s.toLowerCase();
+    if(l==='english'||l.startsWith('lang'))return 'Language and Communication';
+    if(l==='math'||l==='maths'||l.startsWith('math')||l==='quant')return 'Mathematics';
+    if(l==='ana'||l.startsWith('analyt'))return 'Analytical Ability';
+  }
+  return s||'General';
+};
+const inferIbaSec=(x)=>{
+  const tp=String(x.topic||x.subtype||'').toLowerCase();
+  const q=String(x.q||'').toLowerCase();
+  const seq=+(x.seq||x.num||0);
+  if(/data sufficiency|analytical|puzzle|critical reasoning|statement\s*(i|1) |statement\s*(ii|2) /.test(tp+' '+q))return 'Analytical Ability';
+  if(seq>=56&&seq<=70)return 'Analytical Ability';
+  return 'Mathematics';
+};
+const SUG={
+  'IBA DU':[
+    'Time and Work Problem',
+    'Speed, Time & Distance',
+    'Profit & Loss',
+    'Ratio & Proportion',
+    'Percentage',
+    'Algebra & Equations',
+    'Geometry',
+    'Number Properties',
+    'Set Theory & Venn Diagram',
+    'Data Sufficiency',
+    'Reading Comprehension',
+    'Grammar & Error Detection',
+    'Vocabulary & Fill in the Blank',
+    'Critical Reasoning',
+    'Analytical Puzzle'
+  ],
+  GRE:['Quant','Text Completion','Sentence Equivalence','Reading Comp'],
+  GMAT:['Quant','Critical Reasoning','Reading Comp','Data Insights']
+};
+const fmt=s=>Math.floor(s/60)+':'+String(Math.abs(s)%60).padStart(2,'0');
+const st=x=>{const n=x.at.length,ok=x.at.filter(a=>a.ok===true).length;return{n,ok,avg:n?Math.round(x.at.reduce((s,a)=>s+a.s,0)/n):0}};
+const slow=x=>{const s=st(x);return s.n>0&&s.avg>x.target};
+const missed=x=>x.at.length>0&&x.at[x.at.length-1].ok===false;
+const L='ABCDEFGH';
+const toIdx=v=>(v===null||v===undefined||v==='')?-1:(typeof v==='string'?L.indexOf(v.trim().toUpperCase()):(typeof v==='number'&&Number.isInteger(v)?v:-1));
+const num=v=>{v=String(v).trim().replace(/[,%$\s]/g,'');const m=v.match(/^(-?[\d.]+)\/(-?[\d.]+)$/);return m?m[1]/m[2]:parseFloat(v)};
+const okNum=(x,v)=>{const a=num(x.a),b=num(v);return isFinite(b)&&Math.abs(a-b)<=(x.tol!=null?x.tol:Number.isInteger(a)?1e-9:0.01)};
+const hash=s=>{let a=5381,b=52711;for(const c of s){const k=c.charCodeAt(0);a=(a*33^k)>>>0;b=(b*31+k)>>>0}return a.toString(36)+b.toString(36)};
+
+const hasKey=x=>{
+  if(x.a===null||x.a===undefined||x.a==='')return false;
+  if(x.kind==='numeric')return isFinite(num(x.a));
+  if(x.kind==='multi')return Array.isArray(x.a)&&x.a.length>0;
+  return Number.isInteger(x.a)&&x.a>=0;
+};
+
+const valid=x=>{
+  if(!x||!x.q)return false;
+  const k=x.kind||'single';
+  if(!['single','multi','numeric'].includes(k))return false;
+  if(k==='numeric')return true;
+  if(!Array.isArray(x.o)||x.o.length<2||x.o.length>8)return false;
+  return true;
+};
+
+const norm=(x,fallbackFile)=>{
+  const kind=x.kind||'single';
+  const file=x._file||fallbackFile||'default.json';
+  const set=x.set||x.set_id||'';
+  const seq=Number.isFinite(+x.seq)?+x.seq:(Number.isFinite(+x.num)?+x.num:0);
+  let a=null;
+  if(kind==='numeric'){
+    a=(x.a!==undefined&&x.a!==null&&x.a!=='')?x.a:null;
+  }else if(kind==='multi'){
+    if(Array.isArray(x.a))a=x.a.map(toIdx).filter(i=>i>=0&&i<(x.o||[]).length).sort((p,q)=>p-q);
+  }else{
+    const idx=toIdx(x.a);
+    a=(Number.isInteger(idx)&&idx>=0&&idx<(x.o||[]).length)?idx:null;
+  }
+  return{
+    id:x.id||'q'+hash([file,set,seq,x.q,(x.o||[]).join('|')].join('\u0001')),
+    _file:file,
+    exam:x.exam||'IBA DU',
+    type:(()=>{
+      const ex=x.exam||'IBA DU';
+      let sec=normSec(ex,x.type);
+      if(ex==='IBA DU'&&sec==='Mathematics'&&!x._secLocked){
+        sec=inferIbaSec(x);
+      }
+      return sec;
+    })(),
+    topic:x.topic||x.subtype||'',
+    kind,
+    set,
+    seq,
+    passage:x.passage||'',
+    q:String(x.q).trim(),
+    o:kind==='numeric'?[]:x.o.map(String),
+    a,
+    tol:x.tol,
+    ex:x.ex||'',
+    src:x.src||'',
+    note:x.note||'',
+    diff:x.diff||'',
+    star:!!x.star,
+    target:+x.target||75,
+    at:Array.isArray(x.at)?x.at:[]
+  };
+};
+
+const ser=x=>{
+  const y={...x};
+  delete y._file;
+  if(x.kind==='numeric'){
+    if(y.a===null)delete y.a;
+  }else if(x.kind==='multi'){
+    y.a=(x.a&&x.a.length)?x.a.map(i=>L[i]):null;
+  }else{
+    y.a=(Number.isInteger(x.a)&&x.a>=0)?L[x.a]:null;
+  }
+  if(y.tol===undefined)delete y.tol;
+  return y;
+};
+const A=x=>x.kind==='multi'?(x.a||[]):(Number.isInteger(x.a)?[x.a]:[]);
+
+/* Merge imported/fetched paper array with existing Q while preserving local attempts, stars & difficulty */
+function mergePaperArray(arr,fn,preferRemoteContent=true){
+  const cleanFn=fn.replace(/[^a-zA-Z0-9_\-\. ]+/g,'_');
+  const file=cleanFn.endsWith('.json')?cleanFn:cleanFn+'.json';
+  const existing=new Map(Q.filter(x=>x._file===file).map(x=>[x.id,x]));
+  let added=0,updated=0,skipped=0;
+  arr.forEach(raw=>{
+    if(!valid(raw)){skipped++;return;}
+    const y=norm(raw,file);
+    if(existing.has(y.id)){
+      const old=existing.get(y.id);
+      if(preferRemoteContent){
+        if(hasKey(y))old.a=y.a;
+        if(y.ex)old.ex=y.ex;
+        if(y.passage)old.passage=y.passage;
+        if(y.set)old.set=y.set;
+        if(y.seq)old.seq=y.seq;
+        if(y.topic)old.topic=y.topic;
+        if(y.note)old.note=y.note;
+        if(y.q)old.q=y.q;
+        if(y.o&&y.o.length)old.o=y.o;
+      }
+      if(!old.diff&&y.diff)old.diff=y.diff;
+      if(!old.star&&y.star)old.star=y.star;
+      if(Array.isArray(y.at)&&y.at.length){
+        const seenTs=new Set(old.at.map(a=>a.d));
+        y.at.forEach(a=>{if(!seenTs.has(a.d))old.at.push(a);});
+      }
+      updated++;
+    }else{
+      Q.push(y);
+      existing.set(y.id,y);
+      added++;
+    }
+  });
+  return{file,added,updated,skipped};
+}
+
+/* GitHub Pages / static manifest auto-sync (optional papers/manifest.json + built-in fallback) */
+const DEFAULT_REMOTE_PAPERS=['papers/umt03_complete.json','papers/iba_prep_set04_complete.json'];
+
+async function syncFromRepo(silent=false){
+  if(location.protocol==='file:'){
+    if(!silent)setFs('Opened via file:// — use "+ Load JSON(s)" or drag-and-drop to load papers.','warn');
+    return false;
+  }
+  if(!silent)setFs('Checking GitHub / host repo for JSON papers…','warn');
+  let paths=[...DEFAULT_REMOTE_PAPERS];
+  try{
+    const mRes=await fetch('papers/manifest.json',{cache:'no-store'});
+    if(mRes.ok){
+      const mData=await mRes.json();
+      const list=Array.isArray(mData)?mData:(mData.papers||[]);
+      if(list.length)paths=list.map(p=>p.startsWith('papers/')?p:'papers/'+p);
+    }
+  }catch(_){}
+
+  let loadedFiles=0,totalAdded=0,totalUpdated=0;
+  for(const path of paths){
+    try{
+      const r=await fetch(path,{cache:'no-store'});
+      if(!r.ok)continue;
+      const raw=await r.json();
+      const arr=Array.isArray(raw)?raw:(raw&&Array.isArray(raw.questions)?raw.questions:null);
+      if(!arr)continue;
+      const fname=path.split('/').pop();
+      const res=mergePaperArray(arr,fname,true);
+      loadedFiles++;
+      totalAdded+=res.added;
+      totalUpdated+=res.updated;
+    }catch(_){}
+  }
+  if(loadedFiles>0){
+    saveLocal(`Synced ${loadedFiles} repo file(s) (+${totalAdded} new, ${totalUpdated} merged)`);
+    draw();
+    return true;
+  }else{
+    if(!silent)setFs(`No remote papers found — using local cache (${Q.length} Qs). Load JSON files anytime.`,'ok');
+    return false;
+  }
+}
+
+let tab='p',cfg={f:'',e:'',t:'',tp:'',p:'',mode:'byte',n:10},run=null,bf={f:'',e:'',t:'',s:''},kf={f:'',onlyUnanswered:true},flash='',passScroll=0;
+
+const types=(f,e)=>{
+  const found=Q.filter(x=>(!f||x._file===f)&&(!e||x.exam===e)).map(x=>x.type);
+  const base=(!e||e==='IBA DU')?SEC_IBA:[];
+  return [...new Set([...base,...found])];
+};
+const topics=(f,e,t)=>[...new Set(Q.filter(x=>(!f||x._file===f)&&(!e||x.exam===e)&&(!t||x.type===t)&&x.topic).map(x=>x.topic))].sort();
+const opts=(arr,sel,all)=>(all?`<option value="">${all}</option>`:'')+arr.map(v=>`<option value="${esc(v)}" ${v===sel?'selected':''}>${esc(v)}</option>`).join('');
+const paperOpts=(sel,all)=>(all?`<option value="">${all}</option>`:'')+[...new Set(Q.map(x=>x._file))].sort().map(f=>`<option value="${esc(f)}" ${f===sel?'selected':''}>${esc(f.replace(/\.json$/i,''))} (${Q.filter(x=>x._file===f).length})</option>`).join('');
+
+function pool(){
+  const base=Q.filter(x=>(!cfg.f||x._file===cfg.f)&&(!cfg.e||x.exam===cfg.e)&&(!cfg.t||x.type===cfg.t)&&(!cfg.tp||x.topic===cfg.tp));
+  if(!cfg.p)return base;
+  const matched=base.filter(x=>({
+    new:!x.at.length,
+    miss:missed(x),
+    slow:slow(x),
+    star:x.star,
+    hard:x.diff==='hard',
+    unkeyed:!hasKey(x)
+  }[cfg.p]));
+  const matchedSets=new Set(matched.map(x=>x.set?`${x._file}::${x.set}`:'').filter(Boolean));
+  return base.filter(x=>matched.includes(x)||(x.set&&matchedSets.has(`${x._file}::${x.set}`)));
+}
+
+function buildQueue(items,mode,limit){
+  const groups=[];
+  const map=new Map();
+  items.forEach((x,idx)=>{
+    const key=x.set?`${x._file}::${x.set}`:`__solo_${x.id}_${idx}`;
+    if(!map.has(key)){const g=[];map.set(key,g);groups.push(g);}
+    map.get(key).push(x);
+  });
+  groups.forEach(g=>g.sort((a,b)=>(a.seq-b.seq)||a.id.localeCompare(b.id)));
+  groups.forEach(g=>{
+    const sharedPass=(g.find(q=>q.passage)||{}).passage||'';
+    if(sharedPass)g.forEach(q=>{if(!q.passage)q.passage=sharedPass;});
+  });
+
+  if(mode==='paper'){
+    return groups.sort((a,b)=>(a[0].seq-b[0].seq)).flat();
+  }
+  const shuffled=groups.sort(()=>Math.random()-.5);
+  const out=[];
+  for(const g of shuffled){
+    if(out.length>0&&out.length+g.length>limit)continue;
+    out.push(...g);
+    if(out.length>=limit)break;
+  }
+  if(!out.length&&shuffled.length)out.push(...shuffled[0]);
+  return out;
+}
+
+function vEmptyWelcome(){
+  return `<div class=card>
+    <b>Welcome to GigaChadMcq (Standalone / GitHub Pages Mode)</b>
+    <p class=mut>No Python server needed—everything runs in your browser and persists automatically in <code>localStorage</code>.</p>
+    <div class=dropzone id=dropZone>
+      <b>Drop one or more paper <code>.json</code> files here</b><br>
+      <span class=mut>or click <b>+ Load JSON(s)</b> in the top bar (or paste JSON in <b>Stats &amp; Papers</b>).</span>
+    </div>
+    <p class=mut style="margin-top:10px"><b>GitHub Workflow:</b> Keep your JSON files in a <code>papers/</code> folder in your repo (plus an optional <code>papers/manifest.json</code> listing filenames like <code>["umt03_complete.json", "iba_prep_set04_complete.json"]</code>) so any device loads them automatically.</p>
+  </div>`;
+}
+
+function vP(){
+  if(run)return run.fin?vR():vQ();
+  if(!Q.length)return vEmptyWelcome();
+  const n=pool().length;
+  return `<div class=card><b>Start Practice Session</b>
+  <label>Question Paper (JSON file)</label><select data-c=f>${paperOpts(cfg.f,'All papers combined')}</select>
+  <div class=row>
+    <div><label>Exam</label><select data-c=e>${opts(EX,cfg.e,'All exams')}</select></div>
+    <div><label>Section</label><select data-c=t>${opts(types(cfg.f,cfg.e),cfg.t,'All sections')}</select></div>
+    <div><label>Question Type / Topic</label><select data-c=tp>${opts(topics(cfg.f,cfg.e,cfg.t),cfg.tp,'All topics')}</select></div>
+  </div>
+  <div class=row>
+    <div><label>Session Mode</label><select data-c=mode>
+      <option value="byte" ${cfg.mode==='byte'?'selected':''}>Byte-sized (Set-aware random)</option>
+      <option value="paper" ${cfg.mode==='paper'?'selected':''}>Full Paper (Sequential 1→N)</option>
+    </select></div>
+    <div><label>Pull Filter</label><select data-c=p>${[['','Everything'],['new','Not attempted yet'],['miss','Missed last time'],['slow','Flagged slow'],['hard','Marked hard'],['star','Starred'],['unkeyed','Missing answer key']].map(([v,l])=>`<option value="${v}" ${v===cfg.p?'selected':''}>${l}</option>`).join('')}</select></div>
+  </div>
+  ${cfg.mode==='byte'?`<label>Target Question Count (keeps sets intact)</label><select data-c=n>${[5,10,15,20,30].map(v=>`<option ${v==cfg.n?'selected':''}>${v}</option>`).join('')}</select>`:''}
+  <p class=mut>${n} matching question${n===1?'':'s'} available. Marking: <b>+1</b> correct · <b>-1.25</b> wrong · <b>0</b> skipped.</p>
+  <button class=btn data-a=start ${n?'':'disabled'}>Start Practice</button></div>`;
+}
+
+const elapsedFor=(r,idx)=>{
+  const st=r.st[idx];
+  if(st.done)return st.s;
+  return st.banked+(r.i===idx?Math.round((Date.now()-r.t0)/1000):0);
+};
+
+const nextOpenIdx=(r,from)=>{
+  for(let k=from+1;k<r.l.length;k++)if(!r.st[k].done)return k;
+  for(let k=0;k<from;k++)if(!r.st[k].done)return k;
+  return -1;
+};
+
+function vQ(){
+  const r=run,idx=r.i,x=r.l[idx],st=r.st[idx],ch=x.kind!=='numeric',m=x.kind==='multi',ans=ch?A(x):[],keyed=hasKey(x);
+  const doneCount=r.st.filter(s=>s.done).length;
+  const openCount=r.l.length-doneCount;
+  const deferredCount=r.st.filter(s=>!s.done&&s.deferred).length;
+  const nextOpen=nextOpenIdx(r,idx);
+
+  let setBadge='';
+  if(x.set){
+    const siblings=r.l.filter(q=>q._file===x._file&&q.set===x.set);
+    const pos=siblings.indexOf(x)+1;
+    setBadge=`<span class="chip ac">Set: ${esc(x.set)} (${pos} of ${siblings.length})</span>`;
+  }
+
+  const navPills=r.l.map((q,k)=>{
+    const qs=r.st[k];
+    const cls=qs.done?(qs.skipped?'':qs.ok===null?'un':qs.ok?'ok':'bad'):(qs.deferred?'def':'');
+    const lbl=q.seq||k+1;
+    return `<button class="qpill ${cls} ${k===idx?'cur':''}" data-a=jump data-i=${k} title="Q${k+1}${q.seq?' (#'+q.seq+')':''}${qs.done?' · Answered':qs.deferred?' · Deferred / Unattempted':' · Unattempted'}">${lbl}</button>`;
+  }).join('');
+
+  const body=ch?x.o.map((o,k)=>{
+    const on=st.sel.includes(k);
+    let c='';
+    if(st.done){
+      if(keyed)c=ans.includes(k)?'ok':(on?'bad':'');
+      else c=on?'sel':'';
+    }else if(on)c='sel';
+    return `<button class="opt ${c}" data-a=${m?'tog':'pick'} data-k=${k} ${st.done?'disabled':''}>${L[k]}. ${esc(o)}</button>`;
+  }).join(''):`<input id=num inputmode=decimal autocomplete=off placeholder="Type your answer" value="${esc(st.val||'')}" ${st.done?'disabled':''}>`;
+
+  let feedback='';
+  if(st.done){
+    if(st.skipped){
+      feedback=`<p class=mut><b>Skipped (0 marks)</b> · ${st.s}s (target ${x.target}s)</p>`;
+    }else if(!keyed){
+      feedback=`<p class=mut><b>Recorded (${st.s}s)</b> · Answer key not added yet (go to <b>Answer Key</b> tab to grade later).</p>`;
+    }else{
+      feedback=`<p class=mut><b style="color:var(${st.ok?'--ok':'--bad'})">${st.ok?'Correct (+1)':'Incorrect (-1.25)'}</b> · solved in ${st.s}s (target ${x.target}s)${st.s>x.target?' · <span style="color:var(--warn)">SLOW</span>':''}</p>
+      <p>Correct Answer: <b>${esc(ch?ans.map(i=>L[i]).join(', '):x.a)}</b></p>`;
+    }
+  }
+
+  const curSec=elapsedFor(r,idx);
+
+  return `<div class=card>
+  <div class=mut>${idx+1} / ${r.l.length} (${doneCount} done · ${openCount} left) · ${esc(x._file.replace(/\.json$/i,''))} · ${esc(x.type)}${x.topic?` · <b>${esc(x.topic)}</b>`:''} <span id=tm style="float:right;font-variant-numeric:tabular-nums;color:${curSec>x.target?'var(--bad)':''}">${fmt(curSec)} / ${fmt(x.target)}</span></div>
+  <div class=bar><i style="width:${doneCount/r.l.length*100}%"></i></div>
+  <div class=qnav>${navPills}</div>
+  ${setBadge}${st.deferred&&!st.done?`<span class="chip w">Deferred · ${st.banked}s banked</span>`:''}
+  ${x.passage?`<div class=pass id=passBox><div class=pass-hdr><span>PASSAGE / CONDITIONS</span><span>Scrollable</span></div>${esc(x.passage)}</div>`:''}
+  <div class=q>${x.seq?`<b>${x.seq}.</b> `:''}${esc(x.q)}</div>
+  ${m?'<p class=mut>Select all correct answers.</p>':''}${body}
+  ${feedback}
+  ${st.done?`
+    ${x.note?`<p class=mut>${esc(x.note)}</p>`:''}
+    ${x.ex?`<div style="background:var(--bg);padding:10px;border-radius:8px;margin:8px 0;font-size:14px"><b>Explanation:</b> ${esc(x.ex)}</div>`:''}
+    <div class=row style="margin-top:8px">
+      <button class="btn alt sm" data-a=dif data-d=easy>Easy</button>
+      <button class="btn alt sm" data-a=dif data-d=medium>Medium</button>
+      <button class="btn alt sm" data-a=dif data-d=hard>Hard</button>
+      <button class="btn alt sm" data-a=starq>${x.star?'Starred ★':'Star ☆'}</button>
+    </div>
+    ${nextOpen>=0?`
+      <button class=btn data-a=next>Next Unattempted Question (${openCount} remaining)</button>
+      <button class="btn alt" data-a=finish>End Session Now (leave ${openCount} unattempted as 0)</button>
+    `:`
+      <button class=btn data-a=finish>Finish &amp; View Breakdown</button>
+    `}
+  `:`
+    ${ch&&!m?'':'<button class=btn data-a=chk>Check Answer</button>'}
+    <div class=row style="margin-top:8px">
+      ${openCount>1?`<button class="btn alt" style="margin-top:0" data-a=defer>Skip for Now (Come Back Later)</button>`:''}
+      <button class="btn alt" style="margin-top:0" data-a=skip>Final Skip (0 marks)</button>
+    </div>
+    ${deferredCount>0&&nextOpen>=0?`<button class="btn alt sm" style="width:100%;margin-top:8px" data-a=jump data-i=${nextOpen}>Jump to Next Unattempted (${openCount} open)</button>`:''}
+  `}
+  </div>`;
+}
+
+function vR(){
+  const r=run;
+  let score=0,right=0,wrong=0,skip=0,unkeyed=0,totalSec=0;
+  const byType={};
+  const struggles=[];
+
+  r.res.forEach((a,idx)=>{
+    totalSec+=a.s;
+    const t=a.x.topic?`${a.x.type} · ${a.x.topic}`:(a.x.type||'General');
+    const b=byType[t]=byType[t]||{n:0,ok:0,bad:0,skip:0,sec:0,pts:0};
+    b.n++;b.sec+=a.s;
+    let pts=0,status='skip';
+    if(a.skipped){skip++;b.skip++;status='skip';}
+    else if(a.ok===null){unkeyed++;status='unkeyed';}
+    else if(a.ok===true){right++;b.ok++;pts=1;status='ok';}
+    else{wrong++;b.bad++;pts=-1.25;status='bad';}
+    score+=pts;b.pts+=pts;
+
+    const isSlow=a.s>a.x.target;
+    const isVerySlow=a.s>a.x.target*1.5;
+    if(status==='bad'||isSlow){
+      const flags=[];
+      if(status==='bad')flags.push('Wrong (-1.25)');
+      if(isVerySlow)flags.push(`Critical Time Sink (${a.s}s vs ${a.x.target}s)`);
+      else if(isSlow)flags.push(`Over Target (${a.s}s vs ${a.x.target}s)`);
+      if(a.x.topic)flags.push(a.x.topic);
+      struggles.push({idx:idx+1,x:a.x,s:a.s,flags,status});
+    }
+  });
+
+  return `<div class=card>
+    <h2 style="margin:0 0 6px;font-size:20px">Net Score: <span style="color:var(${score>=0?'--ok':'--bad'})">${score.toFixed(2)}</span> / ${r.l.length}</h2>
+    <p class=mut><b>${right}</b> Right (+${right}) · <b>${wrong}</b> Wrong (-${(wrong*1.25).toFixed(2)}) · <b>${skip}</b> Skipped (0)${unkeyed?` · <b>${unkeyed}</b> Pending Key`:''}</p>
+    <p class=mut>Total Time: <b>${fmt(totalSec)}</b> · Avg: <b>${r.res.length?Math.round(totalSec/r.res.length):0}s</b> / question</p>
+    <table class=tbl style="margin-top:10px">
+      <tr><th>Section / Topic</th><th>Qs</th><th>Right</th><th>Wrong</th><th>Skip</th><th>Avg Time</th><th>Net Pts</th></tr>
+      ${Object.entries(byType).map(([k,b])=>`<tr><td>${esc(k)}</td><td>${b.n}</td><td>${b.ok}</td><td>${b.bad}</td><td>${b.skip}</td><td>${Math.round(b.sec/b.n)}s</td><td><b>${b.pts.toFixed(2)}</b></td></tr>`).join('')}
+    </table>
+  </div>
+
+  <div class=card>
+    <b>Struggle &amp; Pacing Flags (${struggles.length})</b>
+    ${struggles.length?struggles.map(st=>`<div class=item>
+      <div><b>Q${st.idx}${st.x.seq?` (#${st.x.seq})`:''}:</b> ${st.flags.map(f=>`<span class="chip ${f.includes('Wrong')||f.includes('Critical')?'b':f===st.x.topic?'ac':'w'}">${esc(f)}</span>`).join('')}</div>
+      <div class=mut style="margin-top:3px">${esc(st.x.q.slice(0,130))}${st.x.q.length>130?'…':''}</div>
+    </div>`).join(''):'<p class=mut>Zero struggle flags! Every attempted question was accurate and within target time.</p>'}
+  </div>
+
+  <div class=card>
+    <b>Full Question-by-Question Log</b>
+    ${r.res.map((a,idx)=>{
+      const chip=a.skipped?'<span class="chip">Skipped (0)</span>':a.ok===null?'<span class="chip ac">Unkeyed</span>':a.ok?'<span class="chip g">+1.00</span>':'<span class="chip b">-1.25</span>';
+      return `<div class=item>${chip}<span class="chip ${a.s>a.x.target?'w':''}">${a.s}s / ${a.x.target}s</span>${a.x.topic?`<span class="chip ac">${esc(a.x.topic)}</span>`:''}
+      <div style="margin-top:3px">${a.x.seq?`<b>${a.x.seq}.</b> `:''}${esc(a.x.q.slice(0,115))}${a.x.q.length>115?'…':''}</div></div>`;
+    }).join('')}
+    <button class=btn data-a=again>New Session</button>
+  </div>`;
+}
+
+function vK(){
+  const list=Q.filter(x=>(!kf.f||x._file===kf.f)&&(!kf.onlyUnanswered||!hasKey(x)));
+  return `<div class=card>
+  <div style="display:flex;justify-content:space-between;align-items:center;gap:8px">
+    <b>Answer Key, Question Type &amp; Explanations Editor</b>
+    <button class="btn sm" data-a=dljson>Download Paper JSON</button>
+  </div>
+  <p class=mut>Assign correct answers (A–E), tag specific question types (e.g., <b>Time and Work Problem</b>), and add brief explanations. Auto-saves to browser storage; click <b>Download Paper JSON</b> when ready to commit to GitHub.</p>
+  <div class=row>
+    <div><label>Paper File</label><select data-c=kf>${paperOpts(kf.f,'All papers')}</select></div>
+    <div><label>Show</label><select data-c=ku>
+      <option value="1" ${kf.onlyUnanswered?'selected':''}>Missing answer key only (${Q.filter(x=>(!kf.f||x._file===kf.f)&&!hasKey(x)).length})</option>
+      <option value="0" ${!kf.onlyUnanswered?'selected':''}>All questions (${Q.filter(x=>!kf.f||x._file===kf.f).length})</option>
+    </select></div>
+  </div>
+  <datalist id=ktl>${[...new Set([...Object.values(SUG).flat(),...topics('','','')])].map(v=>`<option value="${esc(v)}">`).join('')}</datalist>
+  </div>
+  ${list.slice(0,80).map(x=>`<div class=card style="padding:11px">
+    <div class=mut>${esc(x._file)} · ${esc(x.type)} ${x.set?`· Set: ${esc(x.set)}`:''}</div>
+    <div style="margin:4px 0 8px;font-size:15px">${x.seq?`<b>${x.seq}.</b> `:''}${esc(x.q.slice(0,220))}${x.q.length>220?'…':''}</div>
+    <div class=row>
+      <div style="flex:0 0 98px"><label style="margin-top:0">Answer</label>
+        <select data-c=ka data-id="${x.id}">
+          <option value="">-- None --</option>
+          ${x.o.map((o,i)=>`<option value="${i}" ${x.a===i?'selected':''}>${L[i]} (${esc(o.slice(0,18))})</option>`).join('')}
+        </select>
+      </div>
+      <div style="flex:0 0 175px"><label style="margin-top:0">Section</label>
+        <select data-c=ksec data-id="${x.id}">
+          ${[...new Set([...SEC_IBA,x.type])].map(s=>`<option value="${esc(s)}" ${s===x.type?'selected':''}>${esc(s)}</option>`).join('')}
+        </select>
+      </div>
+      <div style="flex:0 0 185px"><label style="margin-top:0">Question Type / Topic</label>
+        <input list=ktl data-c=ktp data-id="${x.id}" value="${esc(x.topic)}" placeholder="e.g. Time and Work Problem">
+      </div>
+      <div><label style="margin-top:0">Brief Explanation</label>
+        <input data-c=ke data-id="${x.id}" value="${esc(x.ex)}" placeholder="Why is this correct?">
+      </div>
+    </div>
+  </div>`).join('')}
+  ${!list.length?'<div class=card><p class=mut>No questions match this filter.</p></div>':''}`;
+}
+
+function vA(){
+  return `<div class=card><b>Add a Single Question</b>
+  <div class=row>
+    <div><label>Target Paper File</label><input id=af list=fl value="${esc(cfg.f||'default.json')}" placeholder="e.g. iba_mba_2017.json"><datalist id=fl>${[...new Set(Q.map(x=>x._file))].map(f=>`<option value="${esc(f)}">`).join('')}</datalist></div>
+    <div><label>Exam</label><select id=ae>${opts(EX,'IBA DU')}</select></div>
+  </div>
+  <div class=row>
+    <div><label>Section</label><input id=at list=sl value="Mathematics" placeholder="e.g. Mathematics"><datalist id=sl><option value="Language and Communication"><option value="Mathematics"><option value="Analytical Ability"></datalist></div>
+    <div><label>Question Type / Topic</label><input id=atp list=tl placeholder="e.g. Time and Work Problem"><datalist id=tl>${[...new Set([...Object.values(SUG).flat(),...topics('','',''),...types('','')])].map(v=>`<option value="${esc(v)}">`).join('')}</datalist></div>
+    <div><label>Set ID (optional)</label><input id=aset placeholder="e.g. iba2017-set1"></div>
+  </div>
+  <label>Shared Passage / Conditions (optional)</label><textarea id=apass style="min-height:60px"></textarea>
+  <label>Question</label><textarea id=aq></textarea>
+  <label>Options (one per line, 2–5)</label><textarea id=ao placeholder="Option A&#10;Option B&#10;Option C&#10;Option D&#10;Option E"></textarea>
+  <div class=row>
+    <div><label>Correct (optional)</label><select id=aa><option value="">-- Leave blank --</option>${'ABCDE'.split('').map(v=>`<option>${v}</option>`).join('')}</select></div>
+    <div><label>Target time (sec)</label><input id=atg type=number value=75 min=10></div>
+    <div><label>Difficulty</label><select id=ad><option value="">Unrated</option><option>easy</option><option>medium</option><option>hard</option></select></div>
+  </div>
+  <label>Explanation (optional)</label><textarea id=ax style="min-height:56px"></textarea>
+  <button class=btn data-a=add>Save Question</button><div class=msg>${esc(flash)}</div></div>`;
+}
+
+function vB(){
+  const s=bf.s.toLowerCase(),l=Q.filter(x=>(!bf.f||x._file===bf.f)&&(!bf.e||x.exam===bf.e)&&(!bf.t||x.type===bf.t)&&(!s||(x.q+x.type+x.topic+x.set).toLowerCase().includes(s)));
+  return `<div class=card>
+  <div class=row><select data-c=bf>${paperOpts(bf.f,'All papers')}</select><select data-c=bt>${opts(types(bf.f,bf.e),bf.t,'All 3 sections')}</select><input data-c=bs value="${esc(bf.s)}" placeholder="Search text, section, or topic…"></div>
+  <p class=mut>${l.length} question${l.length===1?'':'s'}${l.length>60?' (showing 60)':''}</p>
+  ${l.slice(0,60).map(x=>{const t=st(x);return `<div class=item>
+    <div>${x.seq?`<b>${x.seq}.</b> `:''}${esc(x.q.slice(0,140))}${x.q.length>140?'…':''}</div>
+    <span class=chip>${esc(x._file.replace(/\.json$/i,''))}</span><span class=chip>${esc(x.type)}</span>
+    ${x.topic?`<span class="chip ac">${esc(x.topic)}</span>`:''}
+    ${x.set?`<span class=chip>Set: ${esc(x.set)}</span>`:''}
+    ${hasKey(x)?`<span class="chip g">Key: ${L[x.a]||x.a}</span>`:'<span class="chip w">No Key</span>'}
+    ${slow(x)?'<span class="chip w">slow</span>':''}${missed(x)?'<span class="chip b">missed last</span>':''}
+    <span class=chip>${t.n?`${t.ok}/${t.n} · avg ${t.avg}s`:'unattempted'}</span>
+    <div class=row style="margin-top:6px"><select data-c=bd data-id=${x.id}>${['','easy','medium','hard'].map(v=>`<option value="${v}" ${v===x.diff?'selected':''}>${v||'Unrated'}</option>`).join('')}</select><button class="btn alt sm" data-a=star data-id=${x.id}>${x.star?'Starred':'Star'}</button><button class="btn alt sm" data-a=del data-id=${x.id}>Delete</button></div>
+  </div>`}).join('')}</div>`;
+}
+
+function vS(){
+  const by={};Q.forEach(x=>{const k=x.type+(x.topic?' · '+x.topic:''),t=st(x);const b=by[k]=by[k]||{q:0,n:0,ok:0,s:0};b.q++;b.n+=t.n;b.ok+=t.ok;b.s+=x.at.reduce((a,c)=>a+c.s,0)});
+  const paperFiles=[...new Set(Q.map(x=>x._file))].sort();
+  return `<div class=card><b>Progress by Section &amp; Question Type</b>
+  <p class=mut>${Q.length} questions across ${paperFiles.length} paper file(s) · ${Q.reduce((s,x)=>s+x.at.length,0)} attempts · ${Q.filter(slow).length} slow · ${Q.filter(missed).length} missed last</p>
+  <table class=tbl><tr><th>Section · Question Type</th><th>Qs</th><th>Acc</th><th>Avg</th></tr>${Object.entries(by).sort((a,b)=>a[0].localeCompare(b[0])).map(([k,b])=>`<tr><td>${esc(k)}</td><td>${b.q}</td><td>${b.n?Math.round(b.ok/b.n*100)+'%':'–'}</td><td>${b.n?Math.round(b.s/b.n)+'s':'–'}</td></tr>`).join('')}</table></div>
+
+  <div class=card><b>Manage Cached Papers (GitHub Commit &amp; Restore)</b>
+  <p class=mut>Export individual paper JSON files to commit back into your GitHub <code>papers/</code> folder, or remove old cached papers.</p>
+  ${paperFiles.length?`<table class=tbl><tr><th>Paper File</th><th>Questions</th><th>Attempted</th><th>Actions</th></tr>
+    ${paperFiles.map(f=>{
+      const qs=Q.filter(x=>x._file===f);
+      const att=qs.filter(x=>x.at.length>0).length;
+      return `<tr><td><code>${esc(f)}</code></td><td>${qs.length}</td><td>${att}/${qs.length}</td>
+        <td style="white-space:nowrap">
+          <button class="btn alt sm" data-a=dlfile data-f="${esc(f)}">Export JSON</button>
+          <button class="btn alt sm" data-a=delfile data-f="${esc(f)}" style="color:var(--bad)">Remove</button>
+        </td></tr>`;
+    }).join('')}
+  </table>`:'<p class=mut>No papers loaded in browser storage yet.</p>'}
+  <div class=row style="margin-top:10px">
+    <button class="btn alt sm" data-a=dlbundle>Download Full Backup Bundle</button>
+    <button class="btn alt sm" data-a=dlmanifest>Download manifest.json</button>
+  </div></div>
+
+  <div class=card><b>Import a Paper JSON File (Paste or File)</b>
+  <p class=mut>Paste a paper JSON array (or a full backup bundle) below to save it into browser storage.</p>
+  <label>Paper File Name (e.g. <code>iba_mba_2017.json</code>)</label>
+  <input id=impName placeholder="iba_mba_2017.json">
+  <label>JSON Array of Questions</label>
+  <textarea id=bk style="min-height:130px" placeholder='[{"seq":32,"exam":"IBA DU","type":"Mathematics","topic":"Time and Work Problem","q":"...","o":["A","B","C","D","E"],"a":null,"ex":""}]'></textarea>
+  <button class=btn data-a=imp>Save to Local Cache</button><div class=msg>${esc(flash)}</div></div>`;
+}
+
+function renderMath(){
+  if(window.renderMathInElement){
+    renderMathInElement($('#v'),{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false});
+  }
+}
+
+function draw(){
+  if(!ready)return;
+  const oldPass=$('#passBox');
+  if(oldPass)passScroll=oldPass.scrollTop;
+  document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('on',b.dataset.t===tab));
+  $('#v').innerHTML=({p:vP,k:vK,a:vA,b:vB,s:vS})[tab]();
+  const newPass=$('#passBox');
+  if(newPass)newPass.scrollTop=passScroll;
+  renderMath();
+}
+
+const pauseCurrent=()=>{
+  const r=run;
+  if(!r||r.fin)return;
+  const st=r.st[r.i];
+  if(!st.done){
+    if(r.l[r.i].kind==='numeric'){const el=$('#num');if(el)st.val=el.value;}
+    st.banked+=Math.round((Date.now()-r.t0)/1000);
+  }
+};
+
+const switchTo=targetIdx=>{
+  const r=run;
+  if(!r||targetIdx<0||targetIdx>=r.l.length)return;
+  const prev=r.l[r.i];
+  pauseCurrent();
+  r.i=targetIdx;
+  r.t0=Date.now();
+  const nxt=r.l[r.i];
+  if(!nxt||nxt.set!==prev.set||nxt._file!==prev._file)passScroll=0;
+  draw();
+};
+
+const rec=(ok,skipped=false)=>{
+  const r=run,idx=r.i,x=r.l[idx],st=r.st[idx];
+  const s=st.banked+Math.round((Date.now()-r.t0)/1000);
+  x.at.push({ok,s,d:Date.now()});
+  st.done=true;st.ok=ok;st.skipped=skipped;st.s=s;
+  savePaper(x._file);draw();
+};
+
+const finalizeSession=()=>{
+  const r=run;
+  pauseCurrent();
+  r.res=r.l.map((x,k)=>{
+    const st=r.st[k];
+    if(st.done)return{x,ok:st.ok,s:st.s,skipped:st.skipped};
+    const s=st.banked;
+    if(s>0){x.at.push({ok:null,s,d:Date.now()});savePaper(x._file);}
+    return{x,ok:null,s,skipped:true};
+  });
+  r.fin=true;
+  draw();
+};
+
+function downloadJsonFile(filename,obj){
+  const blob=new Blob([JSON.stringify(obj,null,2)],{type:'application/json'});
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(blob);
+  a.download=filename;
+  a.click();
+  URL.revokeObjectURL(a.href);
+}
+
+async function handleUploadedFiles(fileList){
+  if(!fileList||!fileList.length)return;
+  let totalAdded=0,totalUpdated=0,loadedCount=0;
+  for(const f of fileList){
+    try{
+      const text=await f.text();
+      const raw=JSON.parse(text);
+      if(raw&&typeof raw==='object'&&!Array.isArray(raw)&&raw.files){
+        /* Restore full backup bundle */
+        for(const [fn,arr] of Object.entries(raw.files)){
+          if(Array.isArray(arr)){
+            const res=mergePaperArray(arr,fn,true);
+            totalAdded+=res.added;totalUpdated+=res.updated;loadedCount++;
+          }
+        }
+      }else{
+        const arr=Array.isArray(raw)?raw:(raw&&Array.isArray(raw.questions)?raw.questions:null);
+        if(!arr)continue;
+        const res=mergePaperArray(arr,f.name,true);
+        totalAdded+=res.added;totalUpdated+=res.updated;loadedCount++;
+      }
+    }catch(_){}
+  }
+  if(loadedCount>0){
+    saveLocal(`Loaded ${loadedCount} file(s) (+${totalAdded} new, ${totalUpdated} updated)`);
+    draw();
+  }else{
+    setFs('Could not parse selected JSON file(s).','err');
+  }
+}
+
+const act={
+  go(b){tab=b.dataset.t;flash='';draw()},
+  theme(){
+    const isDark=document.documentElement.dataset.theme==='dark'||(!document.documentElement.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches);
+    const next=isDark?'light':'dark';
+    document.documentElement.dataset.theme=next;
+    localStorage.setItem(THEME_KEY,next);
+  },
+  syncgh(){syncFromRepo(false)},
+  dljson(){
+    const files=[...new Set(Q.map(x=>x._file))];
+    if(!files.length)return setFs('No paper loaded to export.','warn');
+    const targetFile=kf.f||cfg.f||bf.f||files[0];
+    const subset=Q.filter(x=>(x._file||'default.json')===targetFile).map(ser);
+    downloadJsonFile(targetFile,subset);
+    setFs(`Exported ${targetFile} (${subset.length} Qs) — ready to commit to GitHub!`,'ok');
+  },
+  dlfile(b){
+    const targetFile=b.dataset.f;
+    const subset=Q.filter(x=>x._file===targetFile).map(ser);
+    downloadJsonFile(targetFile,subset);
+    setFs(`Exported ${targetFile} (${subset.length} Qs).`,'ok');
+  },
+  delfile(b){
+    const targetFile=b.dataset.f;
+    if(confirm(`Remove ${targetFile} and its local attempts from browser storage?`)){
+      Q=Q.filter(x=>x._file!==targetFile);
+      saveLocal(`Removed ${targetFile}`);
+      draw();
+    }
+  },
+  dlbundle(){
+    if(!Q.length)return setFs('Nothing in local cache to back up yet.','warn');
+    const byFile={};
+    Q.forEach(x=>{const f=x._file||'default.json';(byFile[f]=byFile[f]||[]).push(ser(x));});
+    const stamp=new Date().toISOString().slice(0,10);
+    downloadJsonFile(`gigachadmcq_backup_${stamp}.json`,{ts:Date.now(),files:byFile});
+    setFs(`Downloaded full backup bundle (${Q.length} Qs).`,'ok');
+  },
+  dlmanifest(){
+    const files=[...new Set(Q.map(x=>x._file))].sort();
+    downloadJsonFile('manifest.json',files);
+    setFs('Downloaded manifest.json — place inside papers/ in your GitHub repo!','ok');
+  },
+  start(){
+    const l=buildQueue(pool(),cfg.mode,+cfg.n);
+    passScroll=0;
+    run={l,i:0,st:l.map(()=>({done:false,deferred:false,sel:[],val:'',banked:0,ok:null,skipped:false,s:0})),res:[],fin:false,t0:Date.now()};
+    draw();
+  },
+  pick(b){
+    const k=+b.dataset.k,x=run.l[run.i];
+    run.st[run.i].sel=[k];
+    rec(hasKey(x)?k===x.a:null,false);
+  },
+  tog(b){const k=+b.dataset.k,s=run.st[run.i].sel,i=s.indexOf(k);i<0?s.push(k):s.splice(i,1);draw()},
+  chk(){
+    const r=run,x=r.l[r.i],st=r.st[r.i];
+    if(x.kind==='numeric'){
+      st.val=$('#num').value;if(!st.val.trim())return;
+      rec(hasKey(x)?okNum(x,st.val):null,false);
+    }else{
+      if(!st.sel.length)return;
+      rec(hasKey(x)?(st.sel.length===x.a.length&&x.a.every(i=>st.sel.includes(i))):null,false);
+    }
+  },
+  defer(){
+    const r=run;
+    r.st[r.i].deferred=true;
+    const nxt=nextOpenIdx(r,r.i);
+    if(nxt>=0)switchTo(nxt);
+    else draw();
+  },
+  jump(b){
+    switchTo(+b.dataset.i);
+  },
+  skip(){run.st[run.i].sel=[];rec(null,true)},
+  next(){
+    const nxt=nextOpenIdx(run,run.i);
+    if(nxt>=0)switchTo(nxt);
+    else finalizeSession();
+  },
+  finish(){finalizeSession()},
+  dif(b){const x=run.l[run.i];x.diff=b.dataset.d;savePaper(x._file);b.parentNode.querySelectorAll('[data-a=dif]').forEach(n=>{n.style.fontWeight=n===b?'700':'400';n.style.borderColor=n===b?'var(--ac)':''})},
+  starq(b){const x=run.l[run.i];x.star=!x.star;savePaper(x._file);b.textContent=x.star?'Starred ★':'Star ☆'},
+  again(){run=null;draw()},
+  add(){
+    const o=$('#ao').value.split('\n').map(s=>s.trim()).filter(Boolean),q=$('#aq').value.trim(),av=$('#aa').value;
+    const a=av?'ABCDE'.indexOf(av):null;
+    const fn=($('#af').value.trim()||'default.json').replace(/[^a-zA-Z0-9_\-\. ]+/g,'_');
+    const file=fn.endsWith('.json')?fn:fn+'.json';
+    if(!q||o.length<2||o.length>8||(a!==null&&a>=o.length)){flash='Need a question and 2–8 options.';return draw()}
+    Q.push(norm({_file:file,exam:$('#ae').value,type:$('#at').value.trim()||'General',topic:$('#atp').value.trim(),set:$('#aset').value.trim(),passage:$('#apass').value.trim(),q,o,a,ex:$('#ax').value.trim(),diff:$('#ad').value,target:$('#atg').value},file));
+    savePaper(file);flash=`Saved to ${file} (${Q.filter(x=>x._file===file).length} Qs in paper)`;draw();
+  },
+  star(b){const x=Q.find(y=>y.id===b.dataset.id);x.star=!x.star;savePaper(x._file);draw()},
+  del(b){const x=Q.find(y=>y.id===b.dataset.id);if(x&&confirm('Delete this question?')){Q=Q.filter(y=>y.id!==x.id);savePaper(x._file);draw()}},
+  imp(){
+    try{
+      let raw=JSON.parse($('#bk').value);
+      if(raw&&typeof raw==='object'&&!Array.isArray(raw)&&raw.files){
+        let cnt=0;
+        for(const [fn,arr] of Object.entries(raw.files)){
+          if(Array.isArray(arr)){const r=mergePaperArray(arr,fn,true);cnt+=r.added+r.updated;}
+        }
+        saveLocal('Restored backup bundle');
+        flash=`Restored backup bundle (${cnt} questions processed).`;
+        return draw();
+      }
+      const arr=Array.isArray(raw)?raw:(raw&&Array.isArray(raw.questions)?raw.questions:null);
+      if(!arr)throw 0;
+      let fn=($('#impName').value.trim()||'imported_paper.json').replace(/[^a-zA-Z0-9_\-\. ]+/g,'_');
+      if(!fn.endsWith('.json'))fn+='.json';
+      const res=mergePaperArray(arr,fn,true);
+      savePaper(fn);
+      flash=`Saved to browser cache (${fn}): ${res.added} added, ${res.updated} updated${res.skipped?'. Skipped '+res.skipped+' invalid':''}.`;
+    }catch(e){flash='Invalid JSON format. Paste a JSON array of questions or a backup bundle.'}
+    draw();
+  }
+};
+
+document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(b&&act[b.dataset.a])act[b.dataset.a](b)});
+document.addEventListener('change',e=>{
+  if(e.target.id==='filePicker'){handleUploadedFiles(e.target.files);e.target.value='';return;}
+  const c=e.target.dataset.c;if(!c)return;const v=e.target.value;
+  if(c==='f'){cfg.f=v;cfg.t='';cfg.tp=''}
+  else if(c==='e'){cfg.e=v;cfg.t='';cfg.tp=''}
+  else if(c==='t'){cfg.t=v;cfg.tp=''}
+  else if(c==='tp'||c==='p'||c==='n'||c==='mode')cfg[c]=v;
+  else if(c==='bf')bf.f=v;
+  else if(c==='be')bf.e=v;
+  else if(c==='bt')bf.t=v;
+  else if(c==='kf')kf.f=v;
+  else if(c==='ku')kf.onlyUnanswered=(v==='1');
+  else if(c==='bd'){const x=Q.find(y=>y.id===e.target.dataset.id);if(x){x.diff=v;savePaper(x._file)}return}
+  else if(c==='ka'){const x=Q.find(y=>y.id===e.target.dataset.id);if(x){x.a=v===''?null:+v;savePaper(x._file)}return}
+  else if(c==='ksec'){const x=Q.find(y=>y.id===e.target.dataset.id);if(x){x.type=v;x._secLocked=true;savePaper(x._file)}return}
+  else if(c==='ke'){const x=Q.find(y=>y.id===e.target.dataset.id);if(x){x.ex=v;savePaper(x._file)}return}
+  else if(c==='ktp'){const x=Q.find(y=>y.id===e.target.dataset.id);if(x){x.topic=v.trim();savePaper(x._file)}return}
+  draw();
+});
+document.addEventListener('input',e=>{
+  if(e.target.dataset.c==='bs'){bf.s=e.target.value;const p=e.target.selectionStart;draw();const i=$('[data-c=bs]');i.focus();i.setSelectionRange(p,p)}
+});
+
+/* Drag and drop JSON files anywhere on the page */
+document.addEventListener('dragover',e=>{e.preventDefault();const dz=$('#dropZone');if(dz)dz.classList.add('drag');});
+document.addEventListener('dragleave',e=>{const dz=$('#dropZone');if(dz&&!dz.contains(e.relatedTarget))dz.classList.remove('drag');});
+document.addEventListener('drop',e=>{
+  e.preventDefault();
+  const dz=$('#dropZone');if(dz)dz.classList.remove('drag');
+  if(e.dataTransfer&&e.dataTransfer.files&&e.dataTransfer.files.length){
+    handleUploadedFiles(e.dataTransfer.files);
+  }
+});
+
+setInterval(()=>{
+  if(run&&!run.fin&&run.i<run.l.length&&!run.st[run.i].done){
+    const t=$('#tm');
+    if(t){
+      const el=elapsedFor(run,run.i);
+      const tgt=run.l[run.i].target;
+      t.textContent=`${fmt(el)} / ${fmt(tgt)}`;
+      t.style.color=el>tgt?'var(--bad)':'';
+    }
+  }
+},500);
+
+/* Boot from localStorage first, then silently merge any new papers from GitHub repo */
+(async()=>{
+  try{
+    const raw=localStorage.getItem(LS_KEY)||localStorage.getItem('gigachadmcq_backup_v1');
+    if(raw){
+      const parsed=JSON.parse(raw);
+      const files=parsed.files||{};
+      for(const [fn,arr] of Object.entries(files)){
+        if(Array.isArray(arr)){
+          arr.filter(valid).forEach(x=>Q.push(norm(x,fn)));
+        }
+      }
+    }
+  }catch(_){}
+  ready=true;
+  if(Q.length){
+    const fCount=new Set(Q.map(x=>x._file)).size;
+    setFs(`Loaded from browser cache · ${Q.length} Qs across ${fCount} paper${fCount===1?'':'s'}`,'ok');
+  }else{
+    setFs('Ready · Load JSON files or sync from GitHub repo','ok');
+  }
+  draw();
+  await syncFromRepo(true);
+})();
+</script>
+</body>
+</html>

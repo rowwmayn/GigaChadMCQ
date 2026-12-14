@@ -1,0 +1,1297 @@
+[
+  {
+    "seq": 1,
+    "set": "mock5-ana-1",
+    "exam": "IBA DU",
+    "type": "Analytical Ability",
+    "topic": "Analytical Puzzle",
+    "passage": "John is undecided which of four popular novels to buy. He is considering a spy thriller, a murder mystery, a Gothic romance, and a science fiction novel. The books are written by Rothko, Gorky, Burchfield, and Hopper, not necessarily in that order, and published by Heron, Pigeon, Bluejay, and Sparrow, not necessarily in that order.\n- The book by Rothko is published by Sparrow.\n- The spy thriller is published by Heron.\n- The science fiction novel is by Burchfield and is not published by Bluejay.\n- The Gothic romance is by Hopper.",
+    "q": "Pigeon publishes",
+    "o": [
+      "the murder mystery",
+      "the science fiction novel",
+      "the spy thriller",
+      "the Gothic romance",
+      "the novel by Rothko"
+    ],
+    "a": null,
+    "ex": "",
+    "target": 75
+  },
+  {
+    "seq": 2,
+    "set": "mock5-ana-1",
+    "exam": "IBA DU",
+    "type": "Analytical Ability",
+    "topic": "Analytical Puzzle",
+    "q": "The novel by Gorky is",
+    "o": [
+      "a science fiction novel published by Bluejay",
+      "a Gothic romance published by Bluejay",
+      "published by Heron and is a murder mystery",
+      "published by Pigeon and is a Gothic romance",
+      "published by Heron and is a spy thriller"
+    ],
+    "a": null,
+    "ex": "",
+    "target": 75
+  },
+  {
+    "seq": 3,
+    "set": "mock5-ana-1",
+    "exam": "IBA DU",
+    "type": "Analytical Ability",
+    "topic": "Analytical Puzzle",
+    "q": "John purchases books by the two authors whose names come first and third in alphabetical order. He does not buy",
+    "o": [
+      "the murder mystery",
+      "the book published by Pigeon",
+      "the science fiction novel",
+      "the book published by Bluejay",
+      "the Gothic romance"
+    ],
+    "a": null,
+    "ex": "",
+    "target": 75
+  },
+  {
+    "seq": 4,
+    "set": "mock5-ana-1",
+    "exam": "IBA DU",
+    "type": "Analytical Ability",
+    "topic": "Analytical Puzzle",
+    "q": "On the basis of the first paragraph and statements (2), (3), and (4) only, it is possible to deduce that\nI. Rothko wrote the murder mystery or the spy thriller\nII. Sparrow published the murder mystery or the spy thriller\nIII. the book by Burchfield is published by Sparrow or Pigeon",
+    "o": [
+      "I only",
+      "II only",
+      "III only",
+      "I and III only",
+      "I, II, and III"
+    ],
+    "a": null,
+    "ex": "",
+    "target": 90,
+    "note": "Option E has a minor typo in the original scan ('I, II, and II' for 'I, II, and III')."
+  },
+  {
+    "seq": 5,
+    "set": "mock5-ana-2",
+    "exam": "IBA DU",
+    "type": "Analytical Ability",
+    "topic": "Analytical Puzzle",
+    "passage": "A circus manager must divide eight circus acts—F, L, M, O, R, T, X, and Z—into two groups of four acts each, one group scheduled to perform, one act at a time, in ring 1 and the other group scheduled to perform, also one act at a time, in ring 2. All acts take equally long to perform, and every act that takes place in one of the rings must be scheduled for exactly the same time slot as an act that takes place in the other ring. The schedule must also conform to the following conditions:\n- Act F must take place in one of the rings at the same time that act M takes place in the other ring.\n- Act L must take place in one of the rings at the same time that act O takes place in the other ring.\n- Act R must take place in the same ring as act F.\n- Act T must take place in the same ring as act O.\n- Act X must be the second act that takes place in ring 2.",
+    "q": "Which of the following, without regard to the order in which they will be performed, could be the group of acts to be scheduled for performance in ring 1?",
+    "o": [
+      "F, L, M, and T",
+      "F, L, O, and R",
+      "L, M, O, and T",
+      "M, O, T, and Z",
+      "O, R, T, and Z"
+    ],
+    "a": null,
+    "ex": "",
+    "target": 75
+  },
+  {
+    "seq": 6,
+    "set": "mock5-ana-2",
+    "exam": "IBA DU",
+    "type": "Analytical Ability",
+    "topic": "Analytical Puzzle",
+    "q": "If act T performs in ring 1, which of the following acts must perform in ring 2?",
+    "o": [
+      "F",
+      "L",
+      "M",
+      "R",
+      "Z"
+    ],
+    "a": null,
+    "ex": "",
+    "target": 75
+  },
+  {
+    "seq": 7,
+    "set": "mock5-ana-2",
+    "exam": "IBA DU",
+    "type": "Analytical Ability",
+    "topic": "Analytical Puzzle",
+    "q": "If act R must perform in one of the rings at the same time that act T performs in the other ring, which of the following must be the second act in ring 1?",
+    "o": [
+      "F",
+      "L",
+      "M",
+      "O",
+      "Z"
+    ],
+    "a": null,
+    "ex": "",
+    "target": 75
+  },
+  {
+    "seq": 8,
+    "set": "mock5-ana-2",
+    "exam": "IBA DU",
+    "type": "Analytical Ability",
+    "topic": "Analytical Puzzle",
+    "q": "If the order, from first to last, of circus acts in ring 2 is O, X, T, M, which of the following is an acceptable order of acts in ring 1, also from first to last?",
+    "o": [
+      "F, R, L, Z",
+      "L, Z, F, R",
+      "L, Z, R, F",
+      "Z, L, F, R",
+      "Z, R, L, F"
+    ],
+    "a": null,
+    "ex": "",
+    "target": 75
+  },
+  {
+    "seq": 9,
+    "set": "mock5-ana-3",
+    "exam": "IBA DU",
+    "type": "Analytical Ability",
+    "topic": "Analytical Puzzle",
+    "passage": "A researcher is experimenting with varying arrangements of exactly six units that are electrical conductors—G, J, K, M, P, and S—in a loop containing eight positions, each capable of containing one conductor. In each arrangement, each conductor is at one of the eight positions and two positions are empty. In devising arrangements, the researcher must obey the following restrictions:\n- G must be directly adjacent to J.\n- P must be directly adjacent to S.\n- M must be directly adjacent to S on one side and to an empty position on the other.\n- A signal can be transferred from one conductor directly to another when the two conductors are directly adjacent to each other, and only then. A signal can be transferred either way around the loop, from one conductor to another, until it reaches an empty position. A signal cannot be transferred across an empty position.",
+    "q": "If a signal can be transferred, either directly or indirectly, from J to K, it must be true that a signal can be transferred, either directly or indirectly, from",
+    "o": [
+      "G to K",
+      "G to M",
+      "J to M",
+      "J to P",
+      "J to S"
+    ],
+    "a": null,
+    "ex": "",
+    "target": 75
+  },
+  {
+    "seq": 10,
+    "set": "mock5-ana-3",
+    "exam": "IBA DU",
+    "type": "Analytical Ability",
+    "topic": "Analytical Puzzle",
+    "q": "If K is directly adjacent to P, any of the following could be true EXCEPT:",
+    "o": [
+      "G is directly adjacent to K.",
+      "J is directly adjacent to K.",
+      "J is directly adjacent to P.",
+      "G is directly adjacent to an empty position.",
+      "J is directly adjacent to an empty position."
+    ],
+    "a": null,
+    "ex": "",
+    "target": 75
+  },
+  {
+    "seq": 11,
+    "set": "mock5-ana-3",
+    "exam": "IBA DU",
+    "type": "Analytical Ability",
+    "topic": "Analytical Puzzle",
+    "q": "If P is directly adjacent to an empty position, which of the following is the greatest number of conductors, including starting and ending conductors, that can be used in the transfer of a single signal?",
+    "o": [
+      "Two",
+      "Three",
+      "Four",
+      "Five",
+      "Six"
+    ],
+    "a": null,
+    "ex": "",
+    "target": 75
+  },
+  {
+    "seq": 12,
+    "exam": "IBA DU",
+    "type": "Analytical Ability",
+    "topic": "Data Sufficiency",
+    "q": "What is the value of $y$?\n\n(1) $3|x^2 - 4| = y - 2$\n(2) $|3 - y| = 11$",
+    "o": [
+      "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+      "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+      "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+      "EACH statement ALONE is sufficient.",
+      "Statements (1) and (2) TOGETHER are not sufficient."
+    ],
+    "a": null,
+    "ex": "",
+    "target": 75
+  },
+  {
+    "seq": 13,
+    "exam": "IBA DU",
+    "type": "Analytical Ability",
+    "topic": "Data Sufficiency",
+    "q": "Is $|a| + |b| > |a + b|$?\n\n(1) $a^2 > b^2$\n(2) $|a|b < 0$",
+    "o": [
+      "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+      "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+      "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+      "EACH statement ALONE is sufficient.",
+      "Statements (1) and (2) TOGETHER are not sufficient."
+    ],
+    "a": null,
+    "ex": "",
+    "target": 75
+  },
+  {
+    "seq": 14,
+    "exam": "IBA DU",
+    "type": "Analytical Ability",
+    "topic": "Critical Reasoning",
+    "q": "Which of the following most logically completes the argument?\n\nIn a typical year, Innovair's airplanes are involved in 35 collisions while parked or being towed in airports, with a resulting yearly cost of $1,000,000 for repairs. To reduce the frequency of ground collisions, Innovair will begin giving its ground crews additional training, at an annual cost of $500,000. Although this will cut the number of ground collisions by about half at best, the drop in repair costs can be expected to be much greater, since _________.",
+    "o": [
+      "most ground collisions happen when ground crews are rushing to minimize the time a delayed airplane spends on the ground",
+      "a ground collision typically occurs when there are no passengers on the airplane",
+      "the additional training will focus on helping ground crews avoid those kinds of ground collisions that cause the most costly damage",
+      "the $500,000 cost figure for the additional training of ground crews includes the wages that those crews will earn during the time spent in actual training",
+      "most ground collisions have been caused by the least experienced ground-crew members"
+    ],
+    "a": null,
+    "ex": "",
+    "target": 75
+  },
+  {
+    "seq": 15,
+    "exam": "IBA DU",
+    "type": "Analytical Ability",
+    "topic": "Critical Reasoning",
+    "q": "Many agriculturally intensive areas of the world are beginning to encounter water scarcity problems. As a result, many farmers in these areas are likely to reduce their output as the water supply they need in order to maintain production shrinks. However, one group of farmers in such a region plans to increase their production by implementing techniques for water conservation. Which of the following, if true, would most strongly support the prediction that the group's plan will succeed?",
+    "o": [
+      "Farmers that can gain a larger share of the food market in their regions will be better positioned to control more water resources.",
+      "Most agricultural practices in areas with water shortages are water-intensive.",
+      "Other regions of the world not facing water shortages are likely to make up for the reduction in agricultural output.",
+      "Demand for agricultural products in the group's region is not expected to decline.",
+      "More than half the water used for agriculture in the farmers' region is lost to evaporation or leakage from irrigation channels."
+    ],
+    "a": null,
+    "ex": "",
+    "target": 75
+  },
+  {
+    "seq": 16,
+    "exam": "IBA DU",
+    "type": "Mathematics",
+    "topic": "Number Properties",
+    "q": "When $x$ is divided by $4$, the quotient is $y$ and the remainder is $1$. When $x$ is divided by $7$, the quotient is $z$ and the remainder is $6$. What is the value of $y$ in terms of $z$?",
+    "o": [
+      "$\\frac{7z+6}{4}$",
+      "$\\frac{7z+6}{5}$",
+      "$\\frac{7z+5}{4}$",
+      "$\\frac{7z+7}{45}$",
+      "None of these"
+    ],
+    "a": null,
+    "ex": "",
+    "target": 75
+  },
+  {
+    "seq": 17,
+    "exam": "IBA DU",
+    "type": "Mathematics",
+    "topic": "Sequences & Series",
+    "q": "If $A$ is the sum of the integers from $1$ to $50$ and $B$ is the sum of the integers from $51$ to $100$, what is the value of $B - A$?",
+    "o": [
+      "1275",
+      "2000",
+      "2500",
+      "5050",
+      "None of these"
+    ],
+    "a": null,
+    "ex": "",
+    "target": 60
+  },
+  {
+    "seq": 18,
+    "exam": "IBA DU",
+    "type": "Mathematics",
+    "topic": "Percentage",
+    "q": "Eighty percent of the lights at Hotel California are on at 8 p.m. a certain evening. However, forty percent of the lights that are supposed to be off are actually on and ten percent of the lights that are supposed to be on are actually off. What percent of the lights that are on are supposed to be off?",
+    "o": [
+      "$22\\frac{2}{9}\\%$",
+      "$16\\frac{2}{3}\\%$",
+      "$11\\frac{1}{9}\\%$",
+      "$10\\%$",
+      "None of these"
+    ],
+    "a": null,
+    "ex": "",
+    "target": 90
+  },
+  {
+    "seq": 19,
+    "exam": "IBA DU",
+    "type": "Mathematics",
+    "topic": "Average",
+    "q": "If the average (arithmetic mean) of $a, b, c, d,$ and $e$ is $95$, and the average of $a, b,$ and $e$ is $100$, what is the average of $c$ and $d$?",
+    "o": [
+      "85",
+      "87.5",
+      "92.5",
+      "96.5",
+      "None of these"
+    ],
+    "a": null,
+    "ex": "",
+    "target": 60
+  },
+  {
+    "seq": 20,
+    "exam": "IBA DU",
+    "type": "Mathematics",
+    "topic": "Probability",
+    "q": "Rowan throws $3$ dice and records the product of the numbers appearing at the top of each die as the result of the attempt. What is the probability that the result of any attempt is an odd integer divisible by $25$?",
+    "o": [
+      "$1/36$",
+      "$1/72$",
+      "$7/216$",
+      "$5/216$",
+      "None of these"
+    ],
+    "a": null,
+    "ex": "",
+    "target": 75
+  },
+  {
+    "seq": 21,
+    "exam": "IBA DU",
+    "type": "Mathematics",
+    "topic": "Logarithms",
+    "q": "The value of $\\log_{\\sqrt{6}} 216$ is:",
+    "o": [
+      "$1/6$",
+      "$\\sqrt{6}$",
+      "$3$",
+      "$6$",
+      "None of these"
+    ],
+    "a": null,
+    "ex": "",
+    "target": 60
+  },
+  {
+    "seq": 22,
+    "exam": "IBA DU",
+    "type": "Mathematics",
+    "topic": "Algebra & Equations",
+    "q": "The HCF of $(x^2 - 4)$, $(x^2 - 5x - 6)$ and $(x^2 + x - 6)$ is:",
+    "o": [
+      "$1$",
+      "$x - 2$",
+      "$x + 2$",
+      "$(x^2 + x - 6)$",
+      "None of these"
+    ],
+    "a": null,
+    "ex": "",
+    "target": 60
+  },
+  {
+    "seq": 23,
+    "exam": "IBA DU",
+    "type": "Mathematics",
+    "topic": "Set Theory & Venn Diagram",
+    "q": "If $A$ is the set of multiples of $5$ less than $200$ and $B$ is the set of multiples of $7$ less than $200$, how many members are there in $A \\cap B$?",
+    "o": [
+      "0",
+      "5",
+      "11",
+      "62",
+      "None of these"
+    ],
+    "a": null,
+    "ex": "",
+    "target": 60
+  },
+  {
+    "seq": 24,
+    "exam": "IBA DU",
+    "type": "Mathematics",
+    "topic": "Inequalities",
+    "q": "If $x$ and $y$ are negative and $z$ is positive, which of the following must be true?\n\nI. $(x - y) < (x - z)$\nII. $\\frac{x}{z} < \\frac{y}{z}$\nIII. $\\frac{1}{y} < \\frac{1}{z}$",
+    "o": [
+      "I only",
+      "III only",
+      "I and III only",
+      "II and III only",
+      "None of these"
+    ],
+    "a": null,
+    "ex": "",
+    "target": 75
+  },
+  {
+    "seq": 25,
+    "exam": "IBA DU",
+    "type": "Mathematics",
+    "topic": "Mixture & Alligation",
+    "q": "A mixture of sugar and water contains sugar and water in the ratio of $4:3$. Another mixture of sugar and water contains sugar and water in the ratio of $3:7$. In what ratio should the two mixtures be mixed so that the resultant mixture contains equal proportion of sugar and water?",
+    "o": [
+      "4:9",
+      "9:4",
+      "5:14",
+      "3:5",
+      "None of these"
+    ],
+    "a": null,
+    "ex": "",
+    "target": 75
+  },
+  {
+    "seq": 26,
+    "exam": "IBA DU",
+    "type": "Mathematics",
+    "topic": "Mixture & Alligation",
+    "q": "A mixture of water and milk contains $80\\%$ milk. In $50$ liters of such a mixture, how many liters of water is required to increase the percentage of water to $50\\%$?",
+    "o": [
+      "20",
+      "15",
+      "30",
+      "10",
+      "None of the above"
+    ],
+    "a": null,
+    "ex": "",
+    "target": 60
+  },
+  {
+    "seq": 27,
+    "exam": "IBA DU",
+    "type": "Mathematics",
+    "topic": "Ages Problem",
+    "q": "In 1980, Elaine was $8$ times as old as Adam, and Judy was $3$ times as old as Adam. Elaine is $20$ years older than Judy. How old was Adam in 1988?",
+    "o": [
+      "10",
+      "11",
+      "12",
+      "13",
+      "None of these"
+    ],
+    "a": null,
+    "ex": "",
+    "target": 60
+  },
+  {
+    "seq": 28,
+    "exam": "IBA DU",
+    "type": "Mathematics",
+    "topic": "Ratio & Proportion",
+    "q": "At Jefferson Elementary School, the number of teachers and students (kindergarten through sixth grade) totals $510$. The ratio of students to teachers is $16$ to $1$. Kindergarten students make up $1/5$ of the student population and fifth and sixth graders account for $1/3$ of the remainder. Students in first and second grades account for $1/4$ of all the students. If there are an equal number of students in the third and fourth grades, then the number of students in third grade is how many greater or fewer than the number of students in kindergarten?",
+    "o": [
+      "12 greater",
+      "17 fewer",
+      "28 fewer",
+      "36 fewer",
+      "None of these"
+    ],
+    "a": null,
+    "ex": "",
+    "target": 90
+  },
+  {
+    "seq": 29,
+    "exam": "IBA DU",
+    "type": "Mathematics",
+    "topic": "Ratio & Proportion",
+    "q": "During a particular day, $X$ number of applicants came to IBA to submit their applications before lunch. Of them, $70\\%$ were male applicants. On the same day $Y$ number of applicants came to submit their applications after lunch and all of them were male applicants. On that particular day the ratio of male applicants to female applicants was $4:1$. Calculate $Y$ in terms of $X$.",
+    "o": [
+      "$0.28X$",
+      "$0.35X$",
+      "$0.4X$",
+      "$0.5X$",
+      "None of these"
+    ],
+    "a": null,
+    "ex": "",
+    "target": 75
+  },
+  {
+    "seq": 30,
+    "exam": "IBA DU",
+    "type": "Mathematics",
+    "topic": "Profit & Loss",
+    "q": "To make an instant coffee drink in a coffee machine, $W$ liters of water is needed for every liter of concentrated liquid coffee mix. In a certain weekday in IBA canteen, $C$ liters of concentrated coffee mix are required and coffee is sold for $S$ taka per liter. If coffee mix is bought for $B$ taka per liter and water is free, what will be the gross profit per day?",
+    "o": [
+      "$C(SW - B)$",
+      "$C(S + SW - B)$",
+      "$C(S + W - B)$",
+      "$C(SW + B)$",
+      "None of these"
+    ],
+    "a": null,
+    "ex": "",
+    "target": 75
+  },
+  {
+    "seq": 31,
+    "exam": "IBA DU",
+    "type": "Mathematics",
+    "topic": "Algebra & Equations",
+    "q": "The unit price of a pen is Tk. $20$ for the first $50$ units. Additional units can be bought for Tk. $(20 - \\frac{x}{10})$ per unit. If you can buy $150$ pens for Tk. $2,600$, what is the value of $x$?",
+    "o": [
+      "20",
+      "30",
+      "40",
+      "50",
+      "None of these"
+    ],
+    "a": null,
+    "ex": "",
+    "target": 75
+  },
+  {
+    "seq": 32,
+    "exam": "IBA DU",
+    "type": "Mathematics",
+    "topic": "Profit & Loss",
+    "q": "A trader marks up the goods by $10\\%$ and then gives a discount of $10\\%$. What is the profit or loss percentage?",
+    "o": [
+      "1% profit",
+      "1% loss",
+      "No profit, no loss",
+      "10% loss",
+      "None of these"
+    ],
+    "a": null,
+    "ex": "",
+    "target": 60
+  },
+  {
+    "seq": 33,
+    "exam": "IBA DU",
+    "type": "Mathematics",
+    "topic": "Number Properties",
+    "q": "Find the least possible perfect square number which is exactly divisible by $6, 40, 49$ and $75$.",
+    "o": [
+      "176400",
+      "352800",
+      "705600",
+      "882000",
+      "None of these"
+    ],
+    "a": null,
+    "ex": "",
+    "target": 75
+  },
+  {
+    "seq": 34,
+    "exam": "IBA DU",
+    "type": "Mathematics",
+    "topic": "Interest",
+    "q": "Tk. $12000$ amounts to Tk. $20736$ in $3$ years at $r\\%$ p.a. of compound interest. What is the value of $r$?",
+    "o": [
+      "10%",
+      "25%",
+      "12%",
+      "20%",
+      "None of these"
+    ],
+    "a": null,
+    "ex": "",
+    "target": 75
+  },
+  {
+    "seq": 35,
+    "exam": "IBA DU",
+    "type": "Mathematics",
+    "topic": "Percentage",
+    "q": "A salesman receives a fixed monthly salary plus commission. In April, he earned $4,800, of which $30\\%$ came from commission. In May, he earned $5,200, with the same fixed salary. How much commission did he earn in May?",
+    "o": [
+      "$1,440",
+      "$1,760",
+      "$1,840",
+      "$2,000",
+      "None of these"
+    ],
+    "a": null,
+    "ex": "",
+    "target": 60
+  },
+  {
+    "seq": 36,
+    "exam": "IBA DU",
+    "type": "Mathematics",
+    "topic": "Time and Work Problem",
+    "q": "Ganga, Jamuna and Saraswati can do a piece of work, working together, in $1$ day. Ganga is thrice as efficient as Jamuna and Jamuna takes twice the number of days as Saraswati takes to do it alone. What is the difference between the number of days taken by Ganga and Saraswati?",
+    "o": [
+      "1 day",
+      "3 days",
+      "2 days",
+      "4 days",
+      "None of these"
+    ],
+    "a": null,
+    "ex": "",
+    "target": 75
+  },
+  {
+    "seq": 37,
+    "exam": "IBA DU",
+    "type": "Mathematics",
+    "topic": "Time and Work Problem",
+    "q": "Lindsay can paint $1/x$ of a certain room in $20$ minutes. What fraction of the same room can Joseph paint in $20$ minutes if the two of them can paint the room in an hour, working together at their respective rates?",
+    "o": [
+      "$1/3x$",
+      "$3x/(x-3)$",
+      "$(x-3)/3x$",
+      "$x/(x-3)$",
+      "$(x-3)/x$"
+    ],
+    "a": null,
+    "ex": "",
+    "target": 75
+  },
+  {
+    "seq": 38,
+    "exam": "IBA DU",
+    "type": "Mathematics",
+    "topic": "Percentage",
+    "q": "A small pool filled only with water will require an additional $300$ gallons of water in order to be filled to $80\\%$ of its capacity. If pumping in these additional $300$ gallons of water will increase the amount of water in the pool by $30\\%$, what is the total capacity of the pool in gallons?",
+    "o": [
+      "1000",
+      "1250",
+      "1300",
+      "1600",
+      "None of these"
+    ],
+    "a": null,
+    "ex": "",
+    "target": 75
+  },
+  {
+    "seq": 39,
+    "exam": "IBA DU",
+    "type": "Mathematics",
+    "topic": "Speed, Time & Distance",
+    "q": "Amit covers a certain distance with his own speed, but when he reduces his speed by $10\\text{ km/h}$ his time duration for the journey increases by $40$ hours, while if he increases his speed by $5\\text{ km/h}$ from his original speed he takes $10$ hours less than the original time taken. Find the distance covered by him.",
+    "o": [
+      "1000 km",
+      "1300 km",
+      "1400 km",
+      "1500 km",
+      "None of these"
+    ],
+    "a": null,
+    "ex": "",
+    "target": 90
+  },
+  {
+    "seq": 40,
+    "exam": "IBA DU",
+    "type": "Mathematics",
+    "topic": "Speed, Time & Distance",
+    "q": "In a $1\\text{ km}$ race $A$ gives $B$ a startup of $5$ seconds and still wins over $B$ by $15$ seconds. The ratio of speeds of $A$ and $B$ is $2 : 1$. Find the time taken by $A$ to finish a $2.5\\text{ km}$ race.",
+    "o": [
+      "40 s",
+      "45 s",
+      "50 s",
+      "55 s",
+      "None of these"
+    ],
+    "a": null,
+    "ex": "",
+    "target": 75
+  },
+  {
+    "seq": 41,
+    "exam": "IBA DU",
+    "type": "Mathematics",
+    "topic": "Speed, Time & Distance",
+    "q": "A train crosses a tree in $10$ seconds. If the length of the train be $150\\text{ m}$, then find the speed of the train.",
+    "o": [
+      "$45\\text{ km/h}$",
+      "$54\\text{ km/h}$",
+      "$60\\text{ km/h}$",
+      "$72\\text{ km/h}$",
+      "None of these"
+    ],
+    "a": null,
+    "ex": "",
+    "target": 60
+  },
+  {
+    "seq": 42,
+    "exam": "IBA DU",
+    "type": "Mathematics",
+    "topic": "Sequences & Series",
+    "q": "Find the $n^{\\text{th}}$ term of an AP whose $6^{\\text{th}}$ and $8^{\\text{th}}$ terms are $12$ and $22$ respectively:",
+    "o": [
+      "$7n - 30$",
+      "$n^2 - 24$",
+      "$5n - 18$",
+      "$10n - 18$",
+      "None of these"
+    ],
+    "a": null,
+    "ex": "",
+    "target": 60
+  },
+  {
+    "seq": 43,
+    "exam": "IBA DU",
+    "type": "Mathematics",
+    "topic": "Geometry",
+    "q": "In the figure, $AOB$ is a straight line with ray $OP$ standing at $O$, so $\\angle BOP = 2x^\\circ$ and $\\angle AOP = 2y^\\circ$. $OC$ and $OD$ are angle bisectors of $\\angle BOP$ and $\\angle AOP$ respectively. Find the value of $\\angle COD$.",
+    "o": [
+      "$75^\\circ$",
+      "$90^\\circ$",
+      "$100^\\circ$",
+      "$120^\\circ$",
+      "None of these"
+    ],
+    "a": null,
+    "ex": "",
+    "target": 60
+  },
+  {
+    "seq": 44,
+    "exam": "IBA DU",
+    "type": "Mathematics",
+    "topic": "Geometry & Mensuration",
+    "q": "The figure consists of four small semicircles inscribed inside a large semicircle along its diameter (each touching the next along the straight base). If the small semicircles have radii of $1, 2, 3,$ and $4$, what is the perimeter of the shaded region (the region inside the large semicircle and outside the four small semicircles)?",
+    "o": [
+      "$10\\pi$",
+      "$20\\pi$",
+      "$40\\pi$",
+      "$60\\pi$",
+      "None of these"
+    ],
+    "a": null,
+    "ex": "",
+    "target": 75
+  },
+  {
+    "seq": 45,
+    "exam": "IBA DU",
+    "type": "Mathematics",
+    "topic": "Coordinate Geometry",
+    "q": "If $A$ is at $(3, -1)$ and $B$ is at $(5, 6)$, what is the slope of the perpendicular bisector of segment $\\overline{AB}$?",
+    "o": [
+      "$-\\frac{7}{2}$",
+      "$-\\frac{2}{5}$",
+      "$-\\frac{2}{7}$",
+      "$\\frac{2}{7}$",
+      "None of these"
+    ],
+    "a": null,
+    "ex": "",
+    "target": 60
+  },
+  {
+    "seq": 46,
+    "set": "mock5-eng-rc",
+    "exam": "IBA DU",
+    "type": "Language and Communication",
+    "topic": "Reading Comprehension",
+    "passage": "People generally like to think of themselves as objective decision-makers. When evaluating evidence, they often believe that they carefully consider all available information before reaching a conclusion. Psychological research, however, suggests that this confidence may sometimes be misplaced. Individuals frequently give greater attention to information that supports their existing beliefs while paying less attention to evidence that contradicts them. This tendency is known as confirmation bias.\n\nConfirmation bias does not necessarily involve dishonesty or deliberate ignorance. Instead, it often operates unconsciously. People may remember supporting evidence more easily, interpret ambiguous information in ways that favor their existing opinions, or spend more time reading articles that agree with their views. As a result, they may become increasingly confident in conclusions that are based on only part of the available evidence.\n\nThis tendency can influence decisions in business, science, and everyday life. Managers may become attached to unsuccessful strategies because they notice only encouraging sales figures while overlooking warning signs. Investors may continue supporting poor financial decisions after focusing on optimistic forecasts and ignoring negative indicators. Even researchers must actively guard against confirmation bias by testing alternative explanations rather than seeking evidence that supports only their preferred hypotheses.\n\nRecognizing confirmation bias does not mean that people should distrust every belief they hold. Instead, it highlights the importance of deliberately considering opposing viewpoints and examining evidence that challenges one's initial conclusions. In many cases, the strongest decisions are made not by those who seek confirmation, but by those who actively search for reasons why they might be wrong.",
+    "q": "Which of the following best expresses the main idea of the passage?",
+    "o": [
+      "People usually make decisions based entirely on logic.",
+      "Confirmation bias can lead people to favor supporting evidence, making it important to consider opposing viewpoints.",
+      "Researchers are more biased than other professionals.",
+      "Psychological research has little practical value.",
+      "Confirmation bias is a rare psychological condition that only affects people under extreme workplace stress."
+    ],
+    "a": null,
+    "ex": "",
+    "target": 90
+  },
+  {
+    "seq": 47,
+    "set": "mock5-eng-rc",
+    "exam": "IBA DU",
+    "type": "Language and Communication",
+    "topic": "Reading Comprehension",
+    "q": "According to the passage, confirmation bias often occurs because people—",
+    "o": [
+      "intentionally ignore all evidence.",
+      "unconsciously favor information consistent with their existing beliefs.",
+      "dislike reading newspapers.",
+      "avoid making important decisions.",
+      "are systematically trained by corporations to reject scientific data."
+    ],
+    "a": null,
+    "ex": "",
+    "target": 75
+  },
+  {
+    "seq": 48,
+    "set": "mock5-eng-rc",
+    "exam": "IBA DU",
+    "type": "Language and Communication",
+    "topic": "Reading Comprehension",
+    "q": "The word \"ambiguous\" in the second paragraph most nearly means—",
+    "o": [
+      "Unclear or open to more than one interpretation.",
+      "Highly reliable.",
+      "Extremely detailed.",
+      "Completely false.",
+      "Mathematically precise and universally agreed upon."
+    ],
+    "a": null,
+    "ex": "",
+    "target": 60
+  },
+  {
+    "seq": 49,
+    "set": "mock5-eng-rc",
+    "exam": "IBA DU",
+    "type": "Language and Communication",
+    "topic": "Reading Comprehension",
+    "q": "Which of the following can be inferred from the passage?",
+    "o": [
+      "Considering evidence that challenges one's opinion may improve decision-making.",
+      "Confirmation bias can be completely eliminated.",
+      "Only scientists experience confirmation bias.",
+      "Strong confidence always indicates correct judgment.",
+      "Group decision-making completely eliminates the risk of confirmation bias."
+    ],
+    "a": null,
+    "ex": "",
+    "target": 75
+  },
+  {
+    "seq": 50,
+    "exam": "IBA DU",
+    "type": "Language and Communication",
+    "topic": "Vocabulary & Fill in the Blank",
+    "q": "Choose the word or phrase that best completes the sentence:\n\nMany universities now offer entrepreneurship courses. _________, IBA also provides students with opportunities to develop business skills.",
+    "o": [
+      "For example",
+      "Nevertheless",
+      "Otherwise",
+      "Instead",
+      "On the contrary"
+    ],
+    "a": null,
+    "ex": "",
+    "target": 45
+  },
+  {
+    "seq": 51,
+    "exam": "IBA DU",
+    "type": "Language and Communication",
+    "topic": "Sentence Rearrangement",
+    "q": "Choose the most logical order of the sentences to form a coherent paragraph:\n\nA. Consequently, many households have reduced non-essential spending.\nB. Inflation has increased the prices of food, fuel, and transportation.\nC. Consumers are becoming more cautious about their daily expenses.\nD. Economists expect inflation to remain an important policy challenge.",
+    "o": [
+      "BCAD",
+      "BACD",
+      "BDCA",
+      "CBDA",
+      "ACBD"
+    ],
+    "a": null,
+    "ex": "",
+    "target": 60
+  },
+  {
+    "seq": 52,
+    "exam": "IBA DU",
+    "type": "Language and Communication",
+    "topic": "Word Usage",
+    "q": "Identify the sentence(s) that correctly use the target word (renegade):\n\nI. The renegade soldier refused to follow orders and deserted his post.\nII. Her renegade approach to painting broke all traditional rules.\nIII. We need to renegade the contract before signing it.",
+    "o": [
+      "I only",
+      "both I and II",
+      "both I and III",
+      "both II and III",
+      "All three sentences are correct"
+    ],
+    "a": null,
+    "ex": "",
+    "target": 60
+  },
+  {
+    "seq": 53,
+    "exam": "IBA DU",
+    "type": "Language and Communication",
+    "topic": "Word Usage",
+    "q": "Identify the sentence(s) that correctly use the target word (applaud):\n\nI. The audience rose to applaud the performers.\nII. She applauded the documents before filing them.\nIII. His honesty is something to applaud.",
+    "o": [
+      "I only",
+      "both I and II",
+      "both I and III",
+      "both II and III",
+      "All three sentences are correct"
+    ],
+    "a": null,
+    "ex": "",
+    "target": 60
+  },
+  {
+    "seq": 54,
+    "exam": "IBA DU",
+    "type": "Language and Communication",
+    "topic": "Word Usage",
+    "q": "Identify the sentence(s) that correctly use the target word (cease):\n\nI. The factory will cease operations next month.\nII. She tried to cease the papers from blowing away.\nIII. Cease your complaints and take action!",
+    "o": [
+      "I only",
+      "both I and II",
+      "both I and III",
+      "both II and III",
+      "All three sentences are correct"
+    ],
+    "a": null,
+    "ex": "",
+    "target": 60
+  },
+  {
+    "seq": 55,
+    "exam": "IBA DU",
+    "type": "Language and Communication",
+    "topic": "Reading Comprehension",
+    "q": "Many businesses now use artificial intelligence to answer customer questions automatically. This approach allows employees to focus on more complex tasks.\n\nThe phrase \"This approach\" refers to—",
+    "o": [
+      "customer questions",
+      "using artificial intelligence to answer customer questions",
+      "employees",
+      "complex tasks",
+      "complex tasks being handled exclusively by automated software."
+    ],
+    "a": null,
+    "ex": "",
+    "target": 45
+  },
+  {
+    "seq": 56,
+    "exam": "IBA DU",
+    "type": "Language and Communication",
+    "topic": "Analogy",
+    "q": "ANTIDOTE : POISON — Select the option that has the same relationship as the given pair of words:",
+    "o": [
+      "cure : recovery",
+      "narcotic : sleep",
+      "stimulant : relapse",
+      "tonic : lethargy",
+      "resuscitation : breathing"
+    ],
+    "a": null,
+    "ex": "",
+    "target": 45
+  },
+  {
+    "seq": 57,
+    "exam": "IBA DU",
+    "type": "Language and Communication",
+    "topic": "Sentence Correction",
+    "q": "Due to traffic being backed up, by the time I arrived at my parent's house the reunion [was over for hours and all my relatives have gone].",
+    "o": [
+      "was over for hours and all my relatives have gone",
+      "had been over for hours and all my relatives had gone",
+      "were over for hours and all my relatives had gone",
+      "has been over for hours and all my relatives was gone",
+      "had been over for hours and all my relatives had been gone"
+    ],
+    "a": null,
+    "ex": "",
+    "target": 50
+  },
+  {
+    "seq": 58,
+    "exam": "IBA DU",
+    "type": "Language and Communication",
+    "topic": "Sentence Correction",
+    "q": "If my new job interview works out just right, [I might be able to afford that nice apartment by the park].",
+    "o": [
+      "I might be able to afford that nice apartment by the park",
+      "I could be able to rent the really nice apartment overlooking the park",
+      "the chances are I can be affording the apartment in the park",
+      "perhaps that nice apartment by the park should be affordable",
+      "I think I can be able to afford that nice apartment by the park"
+    ],
+    "a": null,
+    "ex": "",
+    "target": 50
+  },
+  {
+    "seq": 59,
+    "exam": "IBA DU",
+    "type": "Language and Communication",
+    "topic": "Sentence Correction",
+    "q": "The music [for which we heard last night at the concert] was exceptionally good.",
+    "o": [
+      "for which we heard last night at the concert",
+      "to which we listened at the concert last night",
+      "last night at the concert that we listened",
+      "of last night's concert who we heard",
+      "which we listened last night at the concert"
+    ],
+    "a": null,
+    "ex": "",
+    "target": 50
+  },
+  {
+    "seq": 60,
+    "exam": "IBA DU",
+    "type": "Language and Communication",
+    "topic": "Sentence Correction",
+    "q": "Our school band [could might have won first place], but they didn't get to the competition on time and were disqualified.",
+    "o": [
+      "could might have won first place",
+      "possibly could be winning first place",
+      "probably could have won first place",
+      "of first place could have won",
+      "might had been winning first place"
+    ],
+    "a": null,
+    "ex": "",
+    "target": 50
+  },
+  {
+    "seq": 61,
+    "exam": "IBA DU",
+    "type": "Language and Communication",
+    "topic": "Sentence Correction",
+    "q": "The house plants that mom set out on the patio yesterday are dead [which determines we must had had frost] last night.",
+    "o": [
+      "which determines we must had had frost",
+      "which means it must have frosted",
+      "that goes to show the frost must have been",
+      "and this proves the frost has been falling",
+      "showing that it had been frosting"
+    ],
+    "a": null,
+    "ex": "",
+    "target": 50
+  },
+  {
+    "seq": 62,
+    "exam": "IBA DU",
+    "type": "Language and Communication",
+    "topic": "Grammar & Sentence Completion",
+    "q": "Maria _________ that she could not attend classes next week.",
+    "o": [
+      "told to her professors",
+      "said her professors",
+      "told her professors",
+      "is telling her professors",
+      "was telling"
+    ],
+    "a": null,
+    "ex": "",
+    "target": 45
+  },
+  {
+    "seq": 63,
+    "exam": "IBA DU",
+    "type": "Language and Communication",
+    "topic": "Grammar & Sentence Completion",
+    "q": "The fact that space exploration has increased dramatically in the past thirty years _________.",
+    "o": [
+      "is an evidence of us wanting to know more of our solar system",
+      "indicates that we are very eager to learn all we can about our solar system",
+      "how we want to learn more about the solar system",
+      "is pointing to evidence of our intention to know a lot more about what is called our solar system",
+      "indicates that we are very reluctant to learn all we can about our solar system"
+    ],
+    "a": null,
+    "ex": "",
+    "target": 50
+  },
+  {
+    "seq": 64,
+    "exam": "IBA DU",
+    "type": "Language and Communication",
+    "topic": "Grammar & Sentence Completion",
+    "q": "The skiers would rather _________ through the months than go by bus.",
+    "o": [
+      "to travel on train",
+      "traveled by train",
+      "travel by train",
+      "traveling by the train",
+      "None"
+    ],
+    "a": null,
+    "ex": "",
+    "target": 45
+  },
+  {
+    "seq": 65,
+    "exam": "IBA DU",
+    "type": "Language and Communication",
+    "topic": "Grammar & Sentence Completion",
+    "q": "When Henry arrived home after a hard day at work, _________.",
+    "o": [
+      "his wife was sleeping",
+      "his wife slept",
+      "his wife has slept",
+      "his wife has been sleeping",
+      "his wife is sleeping"
+    ],
+    "a": null,
+    "ex": "",
+    "target": 45
+  },
+  {
+    "seq": 66,
+    "exam": "IBA DU",
+    "type": "Language and Communication",
+    "topic": "Grammar & Sentence Completion",
+    "q": "Calculus, _________ elegant and economical symbolic system, can reduce complex problems to simple terms.",
+    "o": [
+      "it is an",
+      "that an",
+      "an",
+      "is an",
+      "is being"
+    ],
+    "a": null,
+    "ex": "",
+    "target": 45
+  },
+  {
+    "seq": 67,
+    "exam": "IBA DU",
+    "type": "Language and Communication",
+    "topic": "Grammar & Error Detection",
+    "q": "Identify the incorrect underlined word/phrase (or No error):\n\nThe workers [A: who] I see in the subway [B: every] afternoon [C: seem] tired and [D: dejected]. [E: No error]",
+    "o": [
+      "A (who)",
+      "B (every)",
+      "C (seem)",
+      "D (dejected)",
+      "E (No error)"
+    ],
+    "a": null,
+    "ex": "",
+    "target": 50
+  },
+  {
+    "seq": 68,
+    "exam": "IBA DU",
+    "type": "Language and Communication",
+    "topic": "Grammar & Error Detection",
+    "q": "Identify the incorrect underlined word/phrase (or No error):\n\nThe article [A: was rejected] because of its length, [B: verbosity], and [C: it presented] [D: only] one point of view. [E: No error]",
+    "o": [
+      "A (was rejected)",
+      "B (verbosity)",
+      "C (it presented)",
+      "D (only)",
+      "E (No error)"
+    ],
+    "a": null,
+    "ex": "",
+    "target": 50
+  },
+  {
+    "seq": 69,
+    "exam": "IBA DU",
+    "type": "Language and Communication",
+    "topic": "Grammar & Error Detection",
+    "q": "Identify the incorrect underlined word/phrase (or No error):\n\nWhen she spoke with the police, she reported her [A: loss; she] stated that a [B: large quantity] of clothing and of [C: valuable] jewelry [D: were missing]. [E: No error]",
+    "o": [
+      "A (loss; she)",
+      "B (large quantity)",
+      "C (valuable)",
+      "D (were missing)",
+      "E (No error)"
+    ],
+    "a": null,
+    "ex": "",
+    "target": 50
+  },
+  {
+    "seq": 70,
+    "exam": "IBA DU",
+    "type": "Language and Communication",
+    "topic": "Grammar & Error Detection",
+    "q": "Identify the incorrect underlined word/phrase (or No error):\n\n[A: Between] the small shops and boutiques of Greenwich Village and the [B: giant] department stores of midtown Manhattan [C: lie] the ethnically varied residential neighborhood [D: of] Chelsea. [E: No error]",
+    "o": [
+      "A (Between)",
+      "B (giant)",
+      "C (lie)",
+      "D (of)",
+      "E (No error)"
+    ],
+    "a": null,
+    "ex": "",
+    "target": 50
+  },
+  {
+    "seq": 71,
+    "exam": "IBA DU",
+    "type": "Language and Communication",
+    "topic": "Grammar & Error Detection",
+    "q": "Identify the incorrect underlined word/phrase (or No error):\n\n[A: Does] that remark [B: infer] that you are [C: displeased] with the way I [D: am managing] the business? [E: No error]",
+    "o": [
+      "A (Does)",
+      "B (infer)",
+      "C (displeased)",
+      "D (am managing)",
+      "E (No error)"
+    ],
+    "a": null,
+    "ex": "",
+    "target": 50
+  },
+  {
+    "seq": 72,
+    "exam": "IBA DU",
+    "type": "Language and Communication",
+    "topic": "Idioms & Prepositions",
+    "q": "Select which sentence(s) violate idiom rules:\n\nI. Jazz originated in New Orleans.\nII. The rumor originated from a misunderstanding.\nIII. The idea originated with the CEO.",
+    "o": [
+      "I only",
+      "II only",
+      "I and II",
+      "II and III",
+      "None"
+    ],
+    "a": null,
+    "ex": "",
+    "target": 50
+  },
+  {
+    "seq": 73,
+    "exam": "IBA DU",
+    "type": "Language and Communication",
+    "topic": "Idioms & Prepositions",
+    "q": "Select which sentence(s) violate idiom rules:\n\nI. They agreed on a plan.\nII. I agree with your opinion.\nIII. She agreed to the proposal.",
+    "o": [
+      "I only",
+      "II only",
+      "I and II",
+      "II and III",
+      "None"
+    ],
+    "a": null,
+    "ex": "",
+    "target": 50
+  },
+  {
+    "seq": 74,
+    "exam": "IBA DU",
+    "type": "Language and Communication",
+    "topic": "Idioms & Phrases",
+    "q": "\"Pull out all the stops\" means:",
+    "o": [
+      "To halt abruptly",
+      "To repair an organ",
+      "To make maximum effort",
+      "To remove obstacles",
+      "To cancel plans"
+    ],
+    "a": null,
+    "ex": "",
+    "target": 45
+  },
+  {
+    "seq": 75,
+    "exam": "IBA DU",
+    "type": "Language and Communication",
+    "topic": "Idioms & Phrases",
+    "q": "\"Sell yourself short\" means:",
+    "o": [
+      "To liquidate assets",
+      "To undervalue your abilities",
+      "To negotiate poorly",
+      "To wear small clothing",
+      "To speak briefly"
+    ],
+    "a": null,
+    "ex": "",
+    "target": 45
+  }
+]
